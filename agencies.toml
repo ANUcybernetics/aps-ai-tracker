@@ -778,7 +778,9 @@ abbr = "NDIA"
 size = "extra-large"
 scope = "voluntary"
 portfolio = "Health, Disability and Ageing"
-url = ""
+url = "https://www.ndis.gov.au/strategies/artificial-intelligence-ai"
+manual = true
+manual_reason = "Cloudflare managed challenge"
 
 [[agencies]]
 name = "National Emergency Management Agency"
