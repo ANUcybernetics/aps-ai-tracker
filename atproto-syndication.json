@@ -1406,6 +1406,11 @@
   "NHFB-20260710T172310Z": {
     "seeded": true
   },
+  "NHFB-20261130T161824Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n3k5gxfzhx2y",
+    "cid": "bafyreibfi4re4fmcxiyanvrngatcsdnszhdvva3e77cqlw3jbpdyhqj2jy",
+    "syndicatedAt": "2026-11-30T16:24:58.726Z"
+  },
   "NHMRC-20251111T061258Z": {
     "seeded": true
   },
