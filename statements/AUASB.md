@@ -5,9 +5,7 @@ source_url: https://www.auasb.gov.au/about-auasb/artificial-intelligence-ai-tran
 title: Artificial Intelligence (AI) transparency statement
 ---
 
-[Contact](https://www.auasb.gov.au/contact/) [![Linked In](https://www.auasb.gov.au/media/hgekxpji/linkedin.svg)](https://www.linkedin.com/company/1144936/) [![Twitter](https://www.auasb.gov.au/media/50uhn0j3/twitter.svg)](https://twitter.com/auasbaus)
-
-[ ![](https://www.auasb.gov.au/media/zz0anaqr/aus-gov-logo.png) Australian Government Auditing and Assurance Standards Board ](https://www.auasb.gov.au/)
+[ ![Australian Government - External Reporting Australia](https://www.auasb.gov.au/images/era-logo.png) ](https://www.auasb.gov.au/)
 
 # Artificial Intelligence (AI) transparency statement
 

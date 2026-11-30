@@ -2,10 +2,11 @@
 abbr: NHFB
 agency: National Health Funding Body
 source_url: https://www.publichospitalfunding.gov.au/about-us/corporate-governance/ai-transparency-statement
-title: AI transparency statement | National Health Funding Body
+title: Artificial intelligence (AI) transparency statement | National Health Funding
+  Body
 ---
 
-[Digital Transformation Agency policy](https://www.digital.gov.au/policy/ai/policy) for responsible Artificial Intelligence (AI) use sets mandatory requirements for the National Health Funding Body's accountable official and transparency statement.
+[Digital Transformation Agency policy](https://www.digital.gov.au/policy/ai/policy) for responsible AI use sets mandatory requirements for the National Health Funding Body's accountable official and transparency statement.
 
 - Background
 
@@ -33,7 +34,7 @@ The NHFB adopts a ‘ _**best practice, fit-for-purpose for a small agency’**_
 
 The NHFB continues to assess available AI tools to determine the benefits the technology provides while ensuring that our AI initiatives align with our values and are in the best interests of the public.
 
-The NHFB is developing a strategic position on our AI adoption. The strategy will include the use of approved AI tools that enhance the quality and efficiency of our services to support our commitment to innovation and excellence.
+The NHFB has developed a strategic position on our AI adoption. The strategy includes the use of approved AI tools that enhance the quality and efficiency of our services to support our commitment to innovation and excellence.
 
 The NHFB will also meet the Digital Transformation Agency’s (DTA) requirements under its _Policy for the responsible use of AI in government_. This includes having an AI use case register, AI impact assessments and clear guidance for staff about AI ethics principles.
 

@@ -5,9 +5,7 @@ source_url: https://aasb.gov.au/about-the-aasb/artificial-intelligence-ai-transp
 title: Artificial Intelligence (AI) transparency statement
 ---
 
-[Contact](https://aasb.gov.au/contact/) [Subscribe](https://confirmsubscription.com/h/r/282293D2CC263DB22540EF23F30FEDED) [![Linked In](https://aasb.gov.au/media/hgekxpji/linkedin.svg)](https://www.linkedin.com/company/aasb/) [![YouTube](https://aasb.gov.au/media/me2k1mvr/youtube2.png)](https://www.youtube.com/@australianaccountingstanda7596)
-
-[ ![](https://aasb.gov.au/media/zz0anaqr/aus-gov-logo.png) Australian Government Australian Accounting Standards Board ](https://aasb.gov.au/)
+[ ![Australian Government - External Reporting Australia](https://aasb.gov.au/images/era-logo.png) ](https://aasb.gov.au/)
 
 # Artificial Intelligence (AI) transparency statement
 
