@@ -1127,3 +1127,12 @@ size = "small"
 scope = "exempt"
 portfolio = "Defence"
 url = ""
+
+[[agencies]]
+name = "External Reporting Australia"
+abbr = "ERA"
+size = "small"
+scope = "mandatory"
+portfolio = "Treasury"
+url = "https://www.era.gov.au/artificial-intelligence-ai-transparency-statement"
+established = "2026-12-01"
