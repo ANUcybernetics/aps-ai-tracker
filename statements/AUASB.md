@@ -1,6 +1,7 @@
 ---
 abbr: AUASB
 agency: Auditing and Assurance Standards Board
+final_url: https://www.auasb.gov.au/archive/historic-information-about-auasb/artificial-intelligence-ai-transparency-statement/
 source_url: https://www.auasb.gov.au/about-auasb/artificial-intelligence-ai-transparency-statement/
 title: Artificial Intelligence (AI) transparency statement
 ---
