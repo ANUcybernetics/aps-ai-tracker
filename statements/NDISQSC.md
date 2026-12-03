@@ -2,104 +2,129 @@
 abbr: NDISQSC
 agency: NDIS Quality and Safeguards Commission
 source_url: https://www.ndiscommission.gov.au/about-us/corporate-reports/ai-statement
-title: Artificial intelligence (AI) transparency statement - February 2026 | NDIS
-  Quality and Safeguards Commission
+title: Artificial intelligence (AI) transparency statement | NDIS Quality and Safeguards
+  Commission
 ---
 
-The NDIS Quality and Safeguards Commission’s commitment to the safe and responsible use of Artificial Intelligence (AI) supports our vision to uphold the rights of people with disability and ensure safe, high-quality services across Australia, now and into the future.
+## Introduction
 
-The NDIS Commission applies the Organisation for Economic Co-operation and Development (OECD) definition of AI in line with the [Policy for the responsible use of AI in government](https://www.digital.gov.au/policy/ai/policy) by the Digital Transformation Agency (DTA) to ensure our AI use is safe, ethical, and transparent.
+The NDIS Quality and Safeguards Commission (NDIS Commission) is committed to using Artificial Intelligence (AI) safely, responsibly and transparently. This supports our work to uphold the rights of people with disability and promote safe, high-quality services across Australia, now and into the future.
 
-_“AI refers to machine-based systems that analyse data, generate insights, and support decision-making in health and welfare contexts. These systems infer patterns from structured and unstructured data to produce outputs such as predictions, classifications, recommendations, or automation of routine tasks, with varying levels of human oversight.”_
+Our approach is guided by the Digital Transformation Agency’s (DTA) [Policy for responsible use of AI in government](https://www.digital.gov.au/ai/ai-in-government-policy), [Australia’s AI Ethics Principles](https://www.industry.gov.au/publications/australias-ai-ethics-principles), [the APS AI Plan for the Australian Public Service](https://www.digital.gov.au/policy/ai/australian-public-service-ai-plan-2025) and the [Organisation for Economic Co-operation and Development (OECD)](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/03/explanatory-memorandum-on-the-updated-oecd-definition-of-an-ai-system_3c815e51/623da898-en.pdf) definition of an AI system. These frameworks help us identify, assess and manage the use of AI in our systems and services.
 
-The NDIS Commission will comply with mandatory requirements under the DTA’s Policy for the Responsible Use of AI in Government, including strategic oversight, operational preparedness, and impact assessment for AI use cases, to ensure our AI practices remain safe, ethical, and transparent.
+## Our Approach to Safe and Responsible Use of AI
+
+At this time, the NDIS Commission is not using AI in any way that members of the public may directly interact with, or be significantly impacted by, without a human intermediary or intervention. As a prerequisite to using AI tools, NDIS Commission staff are required to complete internal training on the use of AI.\
+The AI we use helps our staff make more informed decisions. It frees them to focus more on aspects of our work that require human judgment and empathy.
+
+We comply with mandatory DTA requirements by:
+
+- Building organisational capability
+- Developing and maintaining internal policies and guidance, including mandatory guardrails for high-risk settings
+- Assessing risks and potential impacts of each AI use case
+- Complying with relevant legislation, policies and government standards
+- Maintaining appropriate planning, governance and oversight
+- Updating our approach as AI technology and requirements change.
+
+## AI Governance and Oversight
+
+The NDIS Commission has governance arrangements in place to support the safe, responsible and ethical use of AI. We take a measured, risk-based approach and consider privacy, security, legal, ethical and other potential impacts before implementing an AI use case.
+
+Our governance arrangements include:
+
+- Providing mandatory AI training and guidance for staff
+- Recording AI tools and use cases in an internal register
+- Assigning AI use cases to an accountable system owner and senior executive
+- Assessing potential risks and impacts
+- Escalation when expected outcomes are not achieved or unintended impacts occur
+- Monitoring and maintaining AI through use to ensure it remains safe, effective and fit for purpose
+- Maintaining appropriate human oversight.
+
+## Governance Committees
+
+NDIS Commission Governance Committees comprise senior executives who oversee the NDIS Commission's use of AI, alongside the Chief AI Officer and AI Accountable Official. They provide governance, manage risks, and support the safe and responsible adoption of AI in line with legislation, policy and best practice.\
+The NDIS Commission continues to strengthen governance, policies and staff capability as AI technology, government requirements and good practice evolve.
+
+## Chief AI Officer and AI Accountable Official
+
+Our Chief Operating Officer (COO) has been appointed as the Chief AI Officer. They are responsible for leading and implementation of the AI strategy, supporting innovation, integrating AI into business processes, and driving adoption of AI.\
+Our Chief Information Officer (CIO) has been appointed as the AI Accountable Official. They are responsible for ensuring compliance with all AI obligations and implementation of the policy.
 
 ## Use of AI by the NDIS Commission
 
-At this time, the NDIS Commission is not using AI in any way that members of the public may directly interact with, or be significantly impacted by, without a human intermediary or intervention. As a prerequisite to using AI tools, NDIS Commission staff are required to complete internal training on the use of AI.
+Other than Readspeaker, listed below as text to speech, the NDIS Commission does not currently use AI for direct interaction with the public. The NDIS Commission also does not use AI for activities that significantly affect individuals without human oversight. AI supports our staff to work more efficiently and make informed decisions, allowing them to focus on work that requires human judgement and empathy. Staff are required to complete mandatory training and follow the NDIS Commission’s internal AI policy.
 
-The AI we use helps our staff make more informed decisions. It frees them to focus more on aspects of our work that require human judgment and empathy.
+## AI Use Cases and Classification
 
-We classify our AI use according to [classification system for AI](https://www.digital.gov.au/policy/ai/resources/use-classification). Our current and proposed use focuses on the following usage patterns and domains.
+We classify our AI use cases in line with the [Policy for the responsible use of AI in government](https://www.digital.gov.au/ai/ai-in-government-policy). Our current approved AI use cases are:
 
 The table below represents AI usage patterns at the NDIS Commission:
 
-| Usage Pattern                             | Description                                                                                 |
-| ----------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Analytics for insights                    | Identifying patterns and producing insights using data analysis and modelling.              |
-| Workplace productivity                    | Automating routine tasks, assisting with document drafting and summarising content.         |
-| Decision making and administrative action | Informing performance and productivity improvement. No regulatory decisions are made by AI. |
+| Usage Pattern                             | Description                                                                                                                                                                                                                |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Analytics                                 | Identifies patterns, generates insights, forecasts outcomes or makes recommendations from structured or unstructured information to support evidence-based decision-making.                                                |
+| Workplace productivity                    | Supports routine work, communication, collaboration and personal productivity without materially changing business processes or administrative outcomes.                                                                   |
+| Decision making and administrative action | Uses AI to make, or substantially and directly inform, a decision or administrative action that could affect the rights or interests of an individual or entity. This includes refusing or failing to take such an action. |
 
 The table below illustrates how the AI usage patterns are applied within the domains where AI is used at the NDIS Commission:
 
-| Domain                         | Description                                                                                                                                    |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Service delivery               | Supporting clear communication and timely responses.                                                                                           |
-| Compliance and fraud detection | Identifying anomalies to support compliance activities.                                                                                        |
-| Policy and legal               | Assisting analysis and assurance in policy development and legal research.                                                                     |
-| Scientific                     | Processing complex datasets to inform monitoring and research.                                                                                 |
-| Corporate and enabling         | Improving internal operations (e.g. Finance and ICT) AI is not used to automate recruitment, selection, or employment related decision making. |
+| Domain                         | Description                                                                                                                                                                                                                                                                                                        |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Service delivery               | Enhances the efficiency and accessibility of government services through tailored and responsive offerings for the public. Supports the public to engage with services through chatbots, enhanced self-service and multilingual capabilities, and supports the staff and systems that deliver government services. |
+| Compliance and fraud detection | Identifies patterns or anomalies in data to detect fraud, support compliance activity and help agencies administer laws and programs.                                                                                                                                                                              |
+| Policy and legal               | Analyses policy, legislation, legal instruments and related information to support policy development, legal analysis, assurance and advice that is consistent with applicable laws and government obligations. Supports policy development that is consistent with existing laws.                                 |
+| Scientific                     | Processes complex datasets, supports modelling and simulation, predicts outcomes and enhances scientific, environmental, health, biosecurity and monitoring functions.                                                                                                                                             |
+| Corporate and enabling         | Supports corporate and enabling functions, including human resources (HR), finance, procurement, media and communications, record management and information technology (IT).                                                                                                                                      |
 
-## AI governance
+### Lexis+AI
 
-We recognise the importance of robust governance, oversight and accountability. This helps us to ensure AI development and use is ethical and safe and delivers fit for purpose outcomes. We take a measured and cautious approach when exploring AI tools and techniques. We will closely monitor AI-enabled tools through governance processes, and take appropriate action, if intended benefits are not being realised or unintended consequences are arising. We only use AI in ways that maintain the security, privacy, transparency and ethical use of data. We always maintain appropriate human oversight. We continue to evolve our data governance as our maturity increases. We are expanding our policies and guidance to reference AI more directly. AI is evolving rapidly in an ever-changing technology environment. Therefore, we will continue to evaluate and change our data governance to ensure it remains fit for purpose. We will continue to train and develop our staff to ensure we use AI safely, responsibly and ethically.
+The NDIS Commission uses Lexis+AI to support legal and regulatory research activities. Lexis+AI is a generative AI-enabled research platform that assists staff to identify relevant legislation, case law, regulatory guidance, and legal commentary more efficiently. AI may assist staff with legal and policy research, including summarising and comparing sources, identifying relevant authorities and precedents, and preparing draft materials. All outputs are reviewed by staff.
 
-The NDIS Commission will adhere to the Digital Transformation Agency’s Policy for the Responsible Use of AI in Government (Version 2.0), ensuring safe and ethical AI governance. This commitment includes strategic adoption, operationalising responsible practices, clear accountability, and risk-based oversight. The policy is dynamic and will evolve alongside technological advancements, emerging best practices, and regulatory developments.
+Usage Pattern: workplace productivity
 
-## Our Commitment
+Domain: policy and legal.
 
-The NDIS Commission is committed to using AI in a safe, responsible and transparent way. Our AI initiatives align with the APS values, AI Ethics Principles and are central to the public’s best interest. We will:
+### ReadSpeaker
 
-- Comply with relevant legislation, regulations, frameworks, and best practice standards.
-- Continue to work closely with the DTA and use AI in accordance with applicable guidelines and new insights as they emerge.
-- Review this statement annually or when significant changes occur in our AI approach.
+ReadSpeaker is an AI voice technology company focused on text-to-speech that is used on our external website for accessibility purposes.
 
-### Safe and Responsible AI Adoption
+Usage Pattern: workplace productivity
 
-We will be transparent as we adopt responsibly for the evolving AI technology and policy requirements. Our internal policies and guidance will align with the DTA’s Policy and emerging government standards, including mandatory guardrails for high-risk settings. These policies will cover governance, ethical use, security, record keeping, risk mitigation, and staff responsibilities. They will apply to all employees and contractors.
+Domain: service delivery.
 
-## Examples of how we use AI
+### Microsoft 365 Copilot Chat
 
-The NDIS Commission currently uses AI in the following system use cases, including:
+By integrating Microsoft 365 Copilot Chat, the NDIS Commission is enhancing staff productivity. Copilot leverages generative AI to help automate repetitive tasks, summarise documents, assist in drafting emails and reports, and assist with data analysis, with staff responsible for reviewing and finalising content. This enables staff to focus on higher-value work, make more informed decisions, and reduce time spent on manual processes. Sensitive NDIS Commission information is not permitted to be entered into Copilot Chat.
 
-### Microsoft 365 Copilot Chat:
+Usage Pattern: workplace productivity
 
-By integrating Microsoft 365 Copilot Chat, the NDIS Commission is enhancing staff productivity. Copilot leverages generative AI to help automate repetitive tasks, summarise documents, assist in drafting emails and reports, and assist with data analysis, with staff responsible for reviewing and finalising content. This enables staff to focus on higher-value work, make more informed decisions, and reduce time spent on manual processes.
+Domain: corporate and enabling.
 
-_Classification system for AI use: workplace productivity usage pattern, corporate and enabling domain._
+### Cloud based contact solution
 
-### Cloud‑based contact solution:
+The NDIS Commission is enhancing customer service through the adoption of a secure cloud based contact platform. This platform uses AI enabled speech and transcription functions to convert written text to spoken language, transcribe audio conversations, and assess customer sentiment. These capabilities enable the NDIS Commission to gain actionable insights, improve service quality, and optimise communication workflows. The result is a strengthened client experience, achieved through greater transparency, efficiency and responsiveness.
 
-The NDIS Commission is enhancing customer service through the adoption of a secure cloud‑based contact platform. This platform uses AI‑enabled speech and transcription functions to:
+Usage Pattern: analytics
 
-- Convert written text to spoken language.
-- Transcribe audio conversations.
-- Assess customer sentiment.
+Domain: service delivery.
 
-These capabilities enable the NDIS Commission to gain actionable insights, improve service quality, and optimise communication workflows. The result is a strengthened client experience, achieved through greater transparency, efficiency and responsiveness.
+### Annotation of text data
 
-_Classification system for AI use: analytics for insights usage pattern, service delivery domain._
+The NDIS Commission uses AI-enabled text analysis tools to assist with the review of complaints, reportable incidents and audit reports. These tools help staff organise, summarise and analyse large volumes of information more efficiently, identify potential risk indicators, and focus attention on higher-risk matters. This supports timely and informed regulatory activities.\
+The technology assists staff with analysing information but does not make regulatory decisions or determine regulatory outcomes. Information is processed within a secure environment, and the AI tools used by the NDIS Commission do not share or learn from NDIS Commission data. All regulatory assessments and decisions remain the responsibility of NDIS Commission staff.
 
-### Annotation of Text Documents
+Usage Pattern: analytics
 
-This capability is currently scheduled for late February 2026.
+Domain: compliance and fraud detection.
 
-This AI use-case involves deployment of Large Language Models (LLMs) to process text documents, such as Complaints, Reportable Incidents, Audit Reports, etc. Our use of LLMs within this processing is limited to annotation of documents with summary information that supports further analysis. No regulatory decisions are made by the model, nor do the models make recommendations on possible regulatory actions. Information is processed in a secure internal environment.
+## Reviews and updates
 
-Examples of use include the following:
+This statement was first published in February 2026 and will be reviewed annually, or earlier if significant changes occur. Information about AI use and controls reflects the NDIS Commission’s position at the date of publication and may change as tools, risks, use cases and government requirements evolve.
 
-- Identifying specific risk-indicators, such as a description within a Complaint indicating that a Participant was physically injured or that the Participant is a child.
-- Categorisation with regard to main topics or themes.
-- Extraction of entity names to identify relevant Providers or Workers.
-
-_Annotations provided by an LLM may be used to identify records that are relevant to a user’s search, may be presented in a summary or detailed views used by regulatory officers as part of an assessment or investigation, and/or may be used as part of an aggregation for reporting or to inform macro-analysis._
-
-### AI use through the browser
-
-This capability may be available via publicly accessible services; however, the NDIS Commission does not use browser-based AI to make, automate, or determine regulatory or compliance decisions.
-
-## Updates and more information
-
-This transparency statement was created in February 2026. It will be updated to reflect changes in our approach to AI.
+| Date       | Comment                                                                                                |
+| ---------- | ------------------------------------------------------------------------------------------------------ |
+| 23/02/2026 | Transparency Statement Published                                                                       |
+| 25/03/2026 | Updated statement with minor formatting                                                                |
+| 02/12/2026 | Statement reviewed and matured. New structure includes oversight, and use cases have been reformatted. |
 
 For enquiries, please contact [**AI@ndiscommission.gov.au**](mailto:AI@ndiscommission.gov.au).

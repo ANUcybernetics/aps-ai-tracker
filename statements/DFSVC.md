@@ -9,7 +9,7 @@ title: Our AI Transparency Statement | Domestic, Family and Sexual Violence Comm
 
 # Our AI Transparency Statement
 
-###### March 19, 2026
+19 March 2026
 
 The Domestic, Family and Sexual Violence Commission (the Commission) acknowledges the Digital Transformation Agency's [Policy for the responsible use of AI in Government](https://www.digital.gov.au/policy/ai/policy) that sets the approach for the use of Artificial Intelligence (AI) by government.
 

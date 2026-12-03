@@ -8,7 +8,7 @@ title: AI Policy | National Anti-Corruption Commission (NACC)
 
 Content
 
-The Digital Transformation Agency’s (DTA) [Policy for the responsible use of AI](https://www.digital.gov.au/sites/default/files/documents/2024-08/Policy%20for%20the%20responsible%20use%20of%20AI%20in%20government%20v1.1.pdf) in government sets out the Australian Government approach to embrace the opportunities of Artificial Intelligence (AI) technologies and promote the safe and responsible use of AI.
+The Digital Transformation Agency’s (DTA) [Policy for the responsible use of AI](https://www.digital.gov.au/sites/default/files/documents/2026-10/Policy%20for%20the%20responsible%20use%20of%20AI%20in%20government%202_1_1.pdf) in government sets out the Australian Government approach to embrace the opportunities of Artificial Intelligence (AI) technologies and promote the safe and responsible use of AI.
 
 The National Anti-Corruption Commission (NACC) is open to exploring the opportunities presented by AI technologies.
 
