@@ -611,6 +611,11 @@
     "cid": "bafyreiecte433hmegfwe73yjjukyny6ldodj3vkeqrrokmtvzy4okmos7m",
     "syndicatedAt": "2026-08-05T17:40:10.854Z"
   },
+  "CGC-20261203T160433Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n3rnvjpwp62e",
+    "cid": "bafyreie3zt2t64njesmpqjnv7l23a2zhuztpdynnczvm3tptdkrr6tu2ky",
+    "syndicatedAt": "2026-12-03T16:08:05.730Z"
+  },
   "COMCARE-20251111T061258Z": {
     "seeded": true
   },
@@ -1360,6 +1365,11 @@
   },
   "NDISQSC-20260707T070842Z": {
     "seeded": true
+  },
+  "NDISQSC-20261203T160433Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n3rnvk23c32p",
+    "cid": "bafyreibmmpdvf6paknlovgdybdezbin2fonmk7t3bruozkuq5yfemfkztm",
+    "syndicatedAt": "2026-12-03T16:08:06.063Z"
   },
   "NEMA-20260226T005742Z": {
     "seeded": true
