@@ -1,7 +1,7 @@
 ---
 abbr: DSS
 agency: Department of Social Services
-last_updated_text: 12 November 2026
+last_updated_text: 7 December 2026
 source_url: https://www.dss.gov.au/doing-business-us/corporate-policies/artificial-intelligence-ai-transparency-statement
 title: Artificial Intelligence (AI) Transparency Statement | Department of Social
   Services
@@ -30,45 +30,61 @@ Currently, our approved AI use cases are within the:
 - _Service delivery, Policy and legal_ and _Corporate and enabling_ domains; and
 - _Workplace productivity_ , _Analytics for insights_ and _Decision making and administrative action_ usage patterns, of the [classification system for AI use](https://www.digital.gov.au/policy/ai/resources/use-classification).
 
-We currently do not use AI within the _Image processing_ usage patterns, or the _Scientific_ , _Compliance and fraud detection_ , and _Law enforcement, intelligence and security_ domains.
+We currently do not use AI within the Image processing usage patterns, or the Scientific, Compliance and fraud detection, and Law enforcement, intelligence and security domains.
 
 Our staff use AI systems predominantly for:
 
-- Summarising documents, reports and meeting notes into key points.
-- Preparing newsletters, presentations and web content; rewrite drafts for clarity.
-- Creating agendas and recording action items.
-- Generating graphs and dashboards from data; summarising insights.
-- Extracting information and preparing summaries and redacting information.
-- Assisting with drafting policy documents and reviewing them for clarity and compliance.
-- Summarising contract documents and identifying compliance risks.
-- Developing training guides and making technical content easy to understand.
-- Summarising risk registers and preparing risk reports with dashboards.
+- Summarising and analysing documents, reports, meeting minutes, consultation papers and other business content into key points, insights or action items.
+- Creating and updating newsletters, presentations and web content; rewriting drafts for clarity, tone and consistency; and drafting responses.
+- Creating agendas, summarising meetings and notes, generating action items, and supporting task planning and follow-up activities.
+- Analysing data, generating trend graphs and dashboards, and summarising data insights.
+- Extracting information from documents and approved sources, producing summaries and stakeholder background briefs, and supporting background research.
+- Assisting with drafting and reviewing policy documents, procedures and guidelines to enhance clarity, consistency and compliance.
+- Summarising contract clauses, identifying potential compliance risks, and supporting review of agreements and related documentation.
+- Creating and updating structured training materials and converting complex content into accessible language.
+- Summarising risk registers, supporting risk assessments, and drafting risk reports supported by dashboards.
+- Using Copilot capabilities to assist with redaction of information in approved documents and content. This use is assistive only and does not replace human review or judgement.
+- Creating first drafts of documents and business content from prompts, instructions or source material, including reports, briefings, correspondence, submissions, business cases, templates and communications.
+- Supporting internal meetings, workshops and collaborative activities using Microsoft 365 Copilot Facilitator in Microsoft Teams. For preparation, it helps develop agendas and plans and structure activities. During discussions, it supports facilitation, captures contributions and generates ideas. For follow-up, it summarises discussions, identifies decisions and actions, and prepares outputs.
+- Assisting authorised cyber security personnel with investigating security events, interpreting alerts, analysing security information, preparing reports and identifying possible response options using Microsoft Security Copilot. The capability does not autonomously modify systems, accounts, permissions, devices or data.
 - Generating transcripts of public hearings and sessions e.g. Senate Estimates.
-- Speech to text transcription of telephone calls
+- Speech to text transcription of telephone calls.
 - Converting scanned (typed and handwritten) applications submitted to the National Redress Scheme into machine-readable text. The technology assists staff by reducing the need for manual data entry. Before any decision is made, or administrative action is taken, an appropriately authorised staff member will verify the converted text against the original application. The original document will remain the authoritative source of information.
 - AI-assisted analysis, summarisation and structuring of grant-related information to support grants administration activities, including application review, reporting and compliance review. Authorised staff retain responsibility for all assessments and decisions.
 
+The activities above describe what we use AI for. The systems below describe the tools we use to support those activities and any specific limits on their use.
+
 The current AI systems that we utilise are as follows:
 
-1. **GovAI Multi-Model** – We use the GovAI platform as a secure space for staff to test AI models and to support staff learning. This helps build capability uplift and supports safe trials.
-1. **Microsoft Copilot via GovTEAMS** - We use Microsoft Copilot in the secure GovTEAMS environment. This includes an approved Community Grants Hub AI use case to analyse, summarise and structure information to support grants administration activities.
-1. **Microsoft 365 Copilot Chat (DSS Internal)** – We use Microsoft 365 Copilot Chat within the DSS controlled environment.
-1. **Microsoft 365 Copilot (Pilot)** – We have commenced a controlled pilot of the full licensed version of Microsoft 365 Copilot within the DSS controlled environment for approved staff cohorts. The pilot is being implemented using a staged enablement approach, with access granted based on risk, privacy, secrecy and business assessments.
-1. **Microsoft Copilot Agents and Copilot Studio (Pilot)** – We have commenced controlled pilots of Microsoft Copilot Agents within the DSS controlled environment, including Microsoft-provided agents, DSS-developed agents and Copilot Studio developed agents. These capabilities are being evaluated for approved productivity, knowledge management and information analysis use cases and are subject to additional governance and approval requirements.
-1. **Otter AI** – We use Otter AI for a select group of staff, an AI-powered transcription tool designed to convert speech into text.
-1. **AI-enabled Optical Character Recognition (OCR) Solution** – We use an AI-enabled Optical Character Recognition (OCR) solution to support administration of the National Redress Scheme. The technology converts scanned and handwritten documents into machine-readable text to assist staff with processing documentation and extracting relevant information. The OCR solution does not make decisions or determine outcomes. Outputs will be verified by authorised staff and remain subject to the Department’s governance, privacy, record-keeping and security requirements.
+**1. GovAI Multi-Model** – We use the GovAI platform as a secure space for staff to test AI models and to support staff learning. This helps build capability uplift and supports safe trials.
+
+**2. Microsoft Copilot via GovTEAMS** - We use Microsoft Copilot in the secure GovTEAMS environment. This includes an approved Community Grants Hub AI use case to analyse, summarise and structure information to support grants administration activities.
+
+**3. Microsoft 365 Copilot Chat (DSS Internal)** – We use Microsoft 365 Copilot Chat within the DSS controlled environment.
+
+**4. Microsoft 365 Copilot** – Following successful completion of controlled pilots, we are progressively enabling the full licensed version of Microsoft 365 Copilot within the DSS controlled environment for approved staff cohorts. Access is granted through a staged enablement approach based on risk, privacy, secrecy and business assessments.
+
+**5. Microsoft Copilot Agents and Copilot Studio** – Following successful completion of controlled pilots, we are progressively enabling Microsoft Copilot Agents for approved use cases within the DSS controlled environment. These capabilities support productivity, knowledge management and information analysis activities. DSS-developed agents and Copilot Studio developed agents require specific use case approval and controlled deployment, including pilots where applicable. Additional governance and approval requirements apply to these capabilities.
+
+**6. Otter AI** – We use Otter AI for a select group of staff, an AI-powered transcription tool designed to convert speech into text.
+
+**7**. **AI-enabled Optical Character Recognition (OCR) Solution** – We use an AI-enabled Optical Character Recognition (OCR) solution to support administration of the National Redress Scheme. The technology converts scanned and handwritten documents into machine-readable text to assist staff with processing documentation and extracting relevant information. The OCR solution does not make decisions or determine outcomes. Outputs will be verified by authorised staff and remain subject to the Department’s governance, privacy, record-keeping and security requirements.
+
+**8. Microsoft 365 Copilot Facilitator** – We use Facilitator in Microsoft Teams for internal meetings, workshops and collaborative activities. It supports agendas, shared notes, summaries, decisions and action items.
+
+**9. Microsoft Security Copilot** – Authorised cyber security personnel use Microsoft Security Copilot to assist with investigating security events, understanding alerts, analysing security information, preparing reports and identifying possible response options. Use is limited to approved security operations purposes and data sources. The capability does not autonomously modify systems, accounts, security controls, permissions, devices or data.
 
 Consistent with our risk-based approach, access to certain AI capabilities, including the full licensed version of Microsoft 365 Copilot and Copilot Studio developed agents, may be restricted to approved cohorts or use cases following legal, privacy, secrecy and risk assessments.
 
-DSS AI usage does not include use cases that involve direct interaction with the public or that would significantly affect individuals. All outputs from AI tools used internally are reviewed by a human before being applied or acted on. This ensures technology supports DSS operations without replacing human judgment in areas that affect people’s lives.
+DSS AI usage does not include use cases that involve direct interaction with the public. AI supports staff analysis and work but does not replace human judgement or accountability for assessments, decisions and operational actions. All outputs from AI tools used internally are reviewed by a human before being applied or acted on. For cyber security activities, appropriately qualified personnel validate outputs before reliance or operational action, and existing approval processes continue to apply.
 
 ## Our AI Governance Approach
 
 DSS takes a risk-based approach to the use of AI, focusing on identifying, assessing and managing the risks associated with the adoption and use of AI systems. We have appointed our Chief Information Officer (CIO) as our Accountable Official. We have also appointed a Chief AI Officer (CAIO) to provide strategic leadership and oversight.
 
-We have established a comprehensive AI governance framework that ensures AI is used safely, ethically, transparently and accountably across DSS. Under this framework, AI is governed through a use case-based model supported by dedicated governance committees, risk and assurance processes, mandatory legal, privacy, security and impact assessments, ongoing monitoring, and clear accountability arrangements.
+Our AI governance framework governs specific use cases and ensures AI is used safely, ethically, transparently and accountably across DSS. Dedicated governance committees oversee this model, supported by risk and assurance processes, mandatory legal, privacy, security and impact assessments, ongoing monitoring, and clear accountability arrangements.
 
-Every proposed AI use case must undergo a structured risk, legal, privacy and security assessment and receive approval through the department’s governance processes before it can be procured, developed, deployed or used. AI systems are not approved in isolation; approval applies only to specific, defined use cases, and use outside an approved use case is prohibited. Only approved AI use cases may be used within DSS, with each approved use case remaining subject to ongoing assurance, oversight and review throughout its lifecycle.
+Approval applies to specific, defined AI use cases—not to AI systems in isolation. Every proposed use case must undergo a structured risk, legal, privacy and security assessment and receive approval through the department’s governance processes before it can be procured, developed, deployed or used. Only approved AI use cases may be used within DSS; use outside an approved use case is prohibited. Each approved use case remains subject to ongoing assurance, oversight and review throughout its lifecycle.
 
 As part of this framework, we have an AI Governance Committee to oversee the adoption and use of AI within DSS. The Committee’s functions include:
 
@@ -87,19 +103,7 @@ Once implemented, we monitor the effectiveness of AI systems through robust gove
 
 ## Our compliance with the DTA policy
 
-The following table sets out an overview of our compliance with the mandatory requirements of the DTA policy and APS AI Plan:
-
-| **Mandatory Requirement**                             | **Status**     | **Comments**                                                                                                                                                                                                                                               | **Due Date**    |
-| ----------------------------------------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| **AI transparency statement**                         | Compliant      | N/A                                                                                                                                                                                                                                                        | N/A             |
-| **Strategic position on AI adoption**                 | Compliant      | DSS AI Strategy 2026-2028 has been approved and published to all staff                                                                                                                                                                                     | 1 June 2026     |
-| **Accountable officials**                             | Compliant      | We have appointed our Chief Information Officer (CIO) as our Accountable Official.                                                                                                                                                                         | N/A             |
-| **Accountable use case owners**                       | In development | DSS has substantially implemented an AI governance structure. This framework guides how we assess, adopt and monitor AI across the department to ensure responsible and effective use.                                                                     | 1 December 2026 |
-| **Internal AI use case register**                     | In development | DSS has substantially implemented an AI governance structure. This framework guides how we assess, adopt and monitor AI across the department to ensure responsible and effective use.                                                                     | 1 December 2026 |
-| **Operationalise the responsible use of AI**          | In development | DSS has substantially implemented an AI governance structure. This framework guides how we assess, adopt and monitor AI across the department to ensure responsible and effective use.                                                                     | 1 December 2026 |
-| **Staff training on AI**                              | Compliant      | DSS requires staff to complete mandatory AI training, including the _AI in Government Fundamentals_ course. We also encourage further learning through programs offered by the Australian Public Service Commission and the Digital Transformation Agency. | 1 December 2026 |
-| **Assessment of AI Use Cases & subsequent treatment** | In development | As outlined above, DSS has substantially implemented a formal AI governance framework requiring all AI use cases to be assessed in accordance with the DTA policy.                                                                                         | 1 December 2026 |
-| **Chief AI Officer**                                  | Compliant      | Under the APS AI Plan DSS has appointed a Chief AI Officer (CAIO) at the SES Band 3 level to provide strategic leadership and oversight of AI adoption.                                                                                                    | 30 June 2026    |
+DSS has implemented a range of measures to comply with the DTA Policy for the Responsible Use of AI, including publishing an AI Transparency Statement, approving and publishing the DSS AI Strategy 2026-2028, appointing accountable AI officials (including a Chief AI Officer), implementing an AI governance framework, establishing processes for AI use case assessment and oversight, and requiring mandatory AI training for staff.
 
 ## Contact
 
@@ -107,7 +111,7 @@ For questions or feedback, email [AI@dss.gov.au](mailto:AI@dss.gov.au).
 
 This statement is authorised by DSS’s accountable official, the Chief Information Officer.
 
-This AI Transparency Statement was updated on 20 October 2026.
+This AI Transparency Statement was updated on 7 December 2026.
 
 - Print
 
