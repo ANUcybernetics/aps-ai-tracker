@@ -57,4 +57,4 @@ The Reef Authority's AI Transparency Statement was last updated in November 2026
 
 Created Tue, 2026-11-17 11:21
 
-Updated 19 Nov 2026
+Updated 8 Dec 2026
