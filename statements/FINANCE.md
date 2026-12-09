@@ -1,11 +1,10 @@
 ---
 abbr: FINANCE
 agency: Department of Finance
+final_url: https://www.finance.gov.au/about-us/corporate-reporting/artificial-intelligence-ai-transparency-statement
 source_url: https://www.finance.gov.au/about-us/artificial-intelligence-ai-transparency-statement
-title: Artificial Intelligence (AI) Transparency Statement | Department of Finance
+title: Artificial Intelligence (AI) Transparency Statement | finance1
 ---
-
-# Artificial Intelligence (AI) Transparency Statement
 
 The Department of Finance (Finance) is committed to the safe and responsible use of artificial intelligence (AI). We consider AI to offer significant opportunities to improve productivity and service delivery while preserving accountability, transparency and public trust.
 
@@ -13,17 +12,19 @@ As a central agency, we provide high quality advice, frameworks and services to 
 
 ## Our approach to AI
 
+Link copied
+
 The AI Delivery and Enablement (AIDE) function within Finance is responsible for driving the delivery of the APS AI Plan, accelerating AI adoption across the APS, addressing common barriers and monitoring AI implementation, coordinating the APS network of Chief AI Officers and developing metrics for successful AI adoption and use.
 
-The [GovAI](https://www.govai.gov.au/) project directly supports this approach by providing a secure, APS-only environment for exploring AI tools, experimenting safely with AI and data, and sharing early use cases and lessons learned across government. Finance is using this platform to develop and operate [GovAI Chat](https://www.digital.gov.au/policy/ai/australian-public-service-ai-plan-2025/tools), a secure general purpose AI tool designed to expand access to generative AI across the APS in a controlled and secure environment.
+The [GovAI](https://www.govai.gov.au/) \_\_project directly supports this approach by providing a secure, APS-only environment for exploring AI tools, experimenting safely with AI and data, and sharing early use cases and lessons learned across government. Finance is using this platform to develop and operate[GovAI Chat](https://www.digital.gov.au/policy/ai/australian-public-service-ai-plan-2025/tools) \_\_, a secure general purpose AI tool designed to expand access to generative AI across the APS in a controlled and secure environment.
 
-In the use of AI within Finance, we follow whole-of-government policy and support our staff in low-risk use cases, building our internal AI capability as well as the Digital Transformation Agency’s [Policy for the responsible use of AI in government](https://www.digital.gov.au/policy/ai/policy) (the Policy).
+In the use of AI within Finance, we follow whole-of-government policy and support our staff in low-risk use cases, building our internal AI capability as well as the Digital Transformation Agency’s [Policy for the responsible use of AI in government](https://www.digital.gov.au/policy/ai/policy).
 
-We also apply [Australia’s AI Ethics Principles](https://www.industry.gov.au/publications/australias-artificial-intelligence-ethics-principles/australias-ai-ethics-principles) and use the [Organisation for Economic Co-operation and Developments (OECD)](https://oecd.ai/en/ai-principles) definitions to help identify which of our systems use AI.
+We also apply [Australia’s AI Ethics Principles](https://www.industry.gov.au/publications/australias-artificial-intelligence-ethics-principles/australias-ai-ethics-principles) \_\_and use the[Organisation for Economic Co-operation and Developments (OECD)](https://oecd.ai/en/ai-principles)\_\_definitions to help identify which of our systems use AI.
 
-When we consider our use of AI, we apply the DTA’s [Pilot AI assurance framework](https://www.digital.gov.au/policy/ai/pilot-ai-assurance-framework), the [AI impact assessment tool](https://www.digital.gov.au/ai/impact-assessment-tool) and the [Technical standard for government’s use of artificial intelligence](https://www.digital.gov.au/policy/ai/AI-technical-standard) to help us assess impacts, identify risks and put the right safeguards in place.
+When we consider our use of AI, we apply the DTA’s [Pilot AI assurance framework](https://www.digital.gov.au/policy/ai/pilot-ai-assurance-framework) \_\_, the[AI impact assessment tool](https://www.digital.gov.au/ai/impact-assessment-tool) \_\_and the[Technical standard for government’s use of artificial intelligence](https://www.digital.gov.au/policy/ai/AI-technical-standard) to help us assess impacts, identify risks and put the right safeguards in place.
 
-### How we measure the effectiveness of our AI
+### How we measure the effectiveness of our AI\*\*\*\*
 
 We monitor AI adoption, training completion, productivity impacts and AI-related incidents to assess effectiveness and inform updates to our governance settings, guidance and training to ensure AI use remains proportionate, safe and beneficial.
 
@@ -39,6 +40,8 @@ We won’t approve AI solutions or uses that still carry a medium or high level 
 
 ## How we use AI
 
+Link copied
+
 We allow our staff to use AI to improve productivity and help deliver the advice, frameworks and services that Finance provides to government and other agencies.
 
 Finance provides staff with access to AI tools in two ways. In our internal environment, staff can use Microsoft 365 Copilot, which operates within Finance’s Protected network and can be used with information up to PROTECTED, subject to our internal governance arrangements.
@@ -47,7 +50,7 @@ Staff use public generative AI tools to enhance productivity and support their c
 
 Compliance with these requirements is monitored through our information security and governance frameworks.
 
-### **Our AI patterns and domains**
+### Our AI patterns and domains
 
 Finance classifies staff use of AI using the DTA’s [Classification system for AI use](https://www.digital.gov.au/policy/ai/resources/use-classification). Our AI use case patterns and domains are:
 
@@ -58,9 +61,11 @@ We do not use AI within the decision making and administrative action or Image p
 
 ## How we govern our AI use
 
+Link copied
+
 We govern our internal AI in line with applicable laws and regulations, the DTA’s Policy and best practice.
 
-### **Our AI Governance Committee**
+### Our AI Governance Committee\*\*\*\*
 
 We have established an AI Governance Committee (AIGC) as well as appointed an Accountable Official (AO) and a Chief AI Officer (CAIO) to oversee how Finance adopts and uses AI across the department.
 
@@ -70,7 +75,7 @@ The AIGC is jointly chaired by the AO and CAIO, with membership drawn from senio
 - monitoring, assessing and managing AI‑related risks and opportunities
 - overseeing and implementing policies and guidance from the DTA.
 
-### **Our internal policies and processes**
+### Our internal policies and processes\*\*\*\*
 
 Finance has policies and processes for the adoption and use of AI by our staff, including:
 
@@ -89,8 +94,15 @@ Finance is committed to the full implementation of the Policy and to maintaining
 
 ## Who to contact regarding our statement
 
+Link copied
+
 For any questions regarding this statement, or for more information about how Finance uses AI, please email [feedback@finance.gov.au](mailto:feedback@finance.gov.au).
 
 ## Authorisation
 
-This statement is authorised by Finance’s Accountable Official, the First Assistant Secretary, Information, Communication and Technology Division, and the Chief AI Officer, First Assistant Secretary, Artificial Intelligence Delivery and Enablement Division.
+Link copied
+
+This statement is authorised by:
+
+- Finance’s Accountable Official, the First Assistant Secretary, Information, Communication and Technology Division
+- the Chief AI Officer, First Assistant Secretary, Artificial Intelligence Delivery and Enablement Division.
