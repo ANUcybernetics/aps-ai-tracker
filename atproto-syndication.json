@@ -1056,6 +1056,11 @@
     "cid": "bafyreiaglrxtsqzocyyryks2nzccxabblhhu35thb7kppjrw7ihxnxutcm",
     "syndicatedAt": "2026-10-14T16:06:26.993Z"
   },
+  "HEALTHDIRECT-20261210T163131Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4dcnmjadw2g",
+    "cid": "bafyreibzlslm73mg4fnru3fgwmr5ulssdr2uef5hcqizujug7hjj6rd74m",
+    "syndicatedAt": "2026-12-10T16:34:44.346Z"
+  },
   "HOMEAFFAIRS-20251111T061258Z": {
     "seeded": true
   },
@@ -1092,6 +1097,11 @@
   },
   "IA-20260607T062539Z": {
     "seeded": true
+  },
+  "IA-20261210T163131Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4dcnmtd542e",
+    "cid": "bafyreigk72gz7mur3t34fpzvlzazqsapwni36ad4ws7bx4bekmtswataja",
+    "syndicatedAt": "2026-12-10T16:34:44.677Z"
   },
   "IGIS-20251111T063910Z": {
     "seeded": true
