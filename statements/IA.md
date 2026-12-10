@@ -1,7 +1,7 @@
 ---
 abbr: IA
 agency: Infrastructure Australia
-last_updated_text: 15 December 2025
+last_updated_text: 10 December 2026
 source_url: https://www.infrastructureaustralia.gov.au/transparency-statement-use-artificial-intelligence-ai
 title: Transparency Statement on the use of Artificial Intelligence (AI) | Infrastructure
   Australia
@@ -13,10 +13,15 @@ This Transparency Statement outlines Infrastructure Australia’s approach to ad
 
 Infrastructure Australia recognises that AI has the capacity to assist us in achieving more efficient operations and enhanced data analysis to support the delivery of our work.
 
-In accordance with the Australian Government [_classification system_](https://digital.gov.au/ai/resources/use-classification), we currently use, or are planning to use, AI in our corporate and enabling services domains in the following usage patterns:
+In accordance with the Australian Government [_classification system_](https://www.digital.gov.au/ai/ai-in-government-policy/policy-responsible-use-ai-government-version-21-appendix-d-classification-system-ai-use) , we currently use, or are planning to use, AI in our corporate and enabling services domains in the following usage patterns:
 
 - Workplace productivity
-- Analytics for insights
+
+- Analytics
+
+- Strategic support
+
+- Workflow automation
 
 When engaging with Infrastructure Australia, you will be interacting with people.
 
@@ -28,4 +33,4 @@ The Chief Digital & Data Officer is the accountable official for AI at Infrastru
 
 Staff are required to uphold ethical principles and legislative requirements to make sure their use of AI is undertaken responsibly. AI, data and IT policies are available to staff on Infrastructure Australia’s intranet, and staff are required to undergo training prior to using approved AI technologies.
 
-If you have any questions about this statement, please contact us [**ai@infrastructureaustralia.gov.au**](mailto:ai@infrastructureaustralia.gov.au)
+If you have any questions about this statement, please contact us **[ai@infrastructureaustralia.gov.au](mailto:ai@infrastructureaustralia.gov.au)**

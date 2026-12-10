@@ -57,6 +57,6 @@ The use of AI within Geoscience Australia is monitored through an AI register an
 
 ### Reviews and more information
 
-The transparency statement will be reviewed at least every twelve months, or as our approach to AI changes. The most recent update was on 15th May 2026.
+The transparency statement will be reviewed at least every twelve months, or as our approach to AI changes. The most recent update was on 16 November 2026.
 
 For any enquiries relating to Geoscience Australia use of AI or the information provided within this AI Transparency Statement, contact [ai@ga.gov.au](mailto:ai@ga.gov.au)
