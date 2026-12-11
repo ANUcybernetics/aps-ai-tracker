@@ -1,50 +1,96 @@
 ---
 abbr: NFSA
 agency: National Film and Sound Archive of Australia
-source_url: https://www.nfsa.gov.au/stories/articles/nfsa-principles-ml-and-ai
-title: NFSA Principles for Machine Learning and AI | NFSA
+last_updated_text: November 2026
+source_url: https://www.nfsa.gov.au/about/corporate/strategies-plans/nfsa-ai-transparency-statement
+title: NFSA AI transparency statement | NFSA
 ---
 
-_As part of ongoing policy development, NFSA teams collaborated on establishing clear principles regarding the use of machine learning (ML) and artificial intelligence (AI) in our daily practice._
+## Who we are
 
-## NFSA Principles for Machine Learning and Artificial Intelligence Creation and Use
+The National Film and Sound Archive of Australia (NFSA) collects and preserves the audiovisual media that documents Australia’s history, culture and identity – from historic films, broadcasts and sound recordings to contemporary digital media. We help tell the national story through the defining media and technologies of our time, ensuring this heritage remains accessible and meaningful for generations to come. Through its services and public programs, the NFSA helps Australians discover, understand and connect with the stories, cultures, histories and identities shaping our nation.
 
-At the National Film and Sound Archive of Australia, the creation and use of machine learning and artificial intelligence technologies are guided by three key strategies: **building effectively and transparently** , **maintaining trust** and **creating public value**.
+## Why we use AI
 
-From the 1930s to the present, the NFSA and its predecessor institutions have worked on and with emerging media technologies. From nitrate film to digital cinema production and streaming; from wax cylinders, shellac discs and wire audio recordings to LPs, CDs and podcasts; or from video games encoded on cassette tape to hand-held consoles and now VR – the technical evolution of audiovisual media creation, consumption and preservation is at the core of our work.
+As audiovisual media increasingly shape how we create, communicate and experience culture, the NFSA embraces technologies that improve discovery, access and preservation, while expanding its digital capabilities through responsible innovation and experimentation. This includes the use of machine learning and artificial intelligence (AI) to improve how we manage, analyse, preserve and share the national audiovisual collection.
 
-The _National Film and Sound Archive of Australia Act 2008_ requires us to develop, preserve, maintain and share the collection with all Australians – our core responsibility as a trusted custodian of Australia’s audiovisual heritage cannot be understated. As machine learning technologies and generative artificial intelligence systems proliferate within the screen and audio production ecosystems, we have taken an informed and critical approach to these technologies. We seek to develop technologies that help people find, understand and manage the NFSA’s collections to assist us in fulfilling our statutory responsibilities.
+AI helps us process large volumes of information more efficiently, enhance discovery and access for the public and researchers, and support staff by automating routine tasks. This enables greater focus on specialist, creative and high-value work, while maintaining public trust and accountability.
 
-AI has the potential to unlock our vast collection of digitised and born-digital audiovisual material and help transform the NFSA. By increasing the discoverability and accessibility of the collection, AI can significantly improve the efficiency, accuracy and impact of our archival work. However, as an emerging technology and field of practice, AI also presents new risks and challenges that we must proactively manage. The challenge to responsibly deploying these technologies within a cultural archive is threefold: technical, cultural and legal. The following strategies frame our response to these challenges.
+It reduces manual and repetitive work, allowing staff to focus their expertise where it adds the greatest value. It can also help uncover insights, identify patterns and support more informed decision-making, enabling the NFSA to use information as a strategic capability.
 
-### MAINTAIN TRUST
+Realising these benefits depends on trusted, well-managed data that is suitable for reuse and analysis. The NFSA's investment in data stewardship, governance and digital infrastructure provides the foundation for the responsible adoption of AI technologies.
 
-We maintain the trust of the public, creators, collection contributors and NFSA staff by ensuring AI projects work within our collecting policies while paying particular care with First Nations collections and seeking consent from stakeholders and copyright owners where required. We work within the relevant Australian laws, monitor anticipated changes in laws and regulations and actively contribute to the evolution of the legal and copyright environments in which we work. We declare the use of AI and AI-enabled services and contribute to AI literacy and responsible development at the NFSA and beyond.
+Our approach to the use of AI technologies is deliberate and measured. It aligns with government policy, our legal obligations and community expectations, and is grounded in maintaining trust, transparency and accountability.
 
-### BUILD EFFECTIVELY AND TRANSPARENTLY
+We acknowledge that the use of AI carries inherent risks, including potential impacts on privacy, intellectual property and cultural safety. To address these risks, we take a cautious, case-by-case approach, supported by robust governance, transparency and strong ethical oversight throughout the design, implementation and ongoing use of AI systems.
 
-We build and train machine learning systems ourselves so that they can understand Australian content and context. Where appropriate, we mix commercially available products with products built in-house, working experimentally and iteratively. We evaluate systems according to technical quality, cost and fitness, cultural safety and accuracy. We work transparently within the NFSA and collaboratively with external peers and partners, sharing what we learn.
+## Our use of AI
 
-### CREATE PUBLIC VALUE
+The NFSA uses artificial intelligence (AI) to enhance operational efficiency and capability across our roles within the Australian Public Service, the Galleries, Libraries, Archives and Museums (GLAM) sector and the media industries. Our use of AI aligns with the following usage patterns:
 
-Our use of ML and AI improves the discoverability and usability of our collections for everyone while developing AI systems that 'understand Australian' so they can engage directly with our culture. We invest in creating localised ML models for transcription and discovery to use and share with peers in an Australian context.
+- workplace productivity (for example metadata generation, transcription, captioning for collection items, software development and staff tools)
+- analytics for insights (for example data analysis, reporting and collection understanding)
+- decision‑making support in which outputs inform, but do not replace, human judgement.
 
-These principles will evolve as we learn through an iterative process, just as ML and AI technologies and uses evolve. We welcome feedback to ensure we continue to responsibly and thoughtfully use AI and ML technologies as we strive to share Australia’s national audiovisual collection.
+These activities primarily operate within the following domains:
 
-![](https://cdn.sanity.io/images/dhoneoxg/production/12c8dd354fe4ece1de296ed9e41640e6ee8ff610-1000x731.jpg/film_footage_3.jpg?rect=0,1,1000,730&w=100&h=73&auto=format)
+- corporate and enabling domain to support internal operations
+- service delivery domain where we work to improve access to and usability of the national audiovisual collection for industry and research uses and for the public.
 
-We are on the side of creators. NFSA's usage of machine learning and AI is guided by these principles.
+The use of AI technologies at the NFSA complies with the [_Policy for the responsible use of AI in government_](https://www.digital.gov.au/ai/ai-in-government-policy), the [_AI Plan for the Australian Public Service 2025_](https://www.digital.gov.au/policy/ai/australian-public-service-ai-plan-2025) and the [_National framework for the assurance of artificial intelligence in government_](https://www.finance.gov.au/government/public-data/data-and-digital-ministers-meeting/national-framework-assurance-artificial-intelligence-government)\*\*\*\* and is governed through the NFSA Data Stewardship Framework.
 
-## Further reading
+The NFSA will not use AI technologies to infringe on the ownership or intellectual property rights of creators, communities or where there is cultural sensitivity. We invest in staff capability, adopt approved government tools and ensure AI-enabled tools and technologies are legally compliant, ethical and respectful of creators, and actively identify, monitor and manage risks.
 
-The NFSA is a statutory authority established by the [_National Film and Sound Archive Act 2008_ (Cth)](https://www.legislation.gov.au/C2008A00014/latest/versions), and the development and use of AI and ML technologies is guided by the NFSA Act in the ‘endeavour to make the most advantageous use of the national collection in the national interest’ [s6(3)(b)] and to ‘promote the efficient, effective and ethical use of public resources’ [s6(3)(d)]. Visit the [Governance section of our website](https://www.nfsa.gov.au/about/corporate/governance) for more information.
+## Where the public will encounter AI
 
-In our development and use of AI and ML technologies, we are also informed by the Australian Government’s [Artificial Intelligence Ethics Principles](https://www.industry.gov.au/publications/australias-artificial-intelligence-ethics-framework/australias-ai-ethics-principles) and the [National framework for the assurance of artificial intelligence in government](https://www.finance.gov.au/government/public-data/data-and-digital-ministers-meeting/national-framework-assurance-artificial-intelligence-government).
+The general public and researchers are most likely to encounter AI‑generated content through the NFSA’s online discovery services, where AI is used to support discovery, access and research, with appropriate human oversight and data stewardship.
 
-Some NFSA staff use the Wasabi AiR media management platform for machine learning-supported content discovery tasks, and some use machine learning-enabled copy-proofing software for marketing and corporate communications. The NFSA is developing a set of custom transcription, summary, entity recognition and content discovery tools in-house that are specifically suited to NFSA collection content and internal workflows.
+Current key interaction points include:
 
-In October 2024, the NFSA hosted [Fantastic Futures](https://www.nfsa.gov.au/ff24), the annual gathering for the international AI4LAM (AI for Libraries, Archives and Museums) community. This event drew leading technologists, academics and cultural workers together to engage, share ideas and showcase their work. Video recordings of conference sessions are available on-demand, for free, on the Fantastic Futures section of the [NFSA’s Research and Innovation hub](https://www.nfsa.gov.au/research).
+- Collection discovery, research tools and audiovisual access platforms that:
+  - provide records containing AI-generated or AI-enriched metadata, descriptions and other descriptive content
+- External discovery environments in which AI‑generated summaries may be surfaced via publicly available search engines and online generative AI chat interfaces.
 
-## Download the statement
+The NFSA envisages expanding these to include:
 
-[**NFSA Principles for Machine Learning and Artificial Intelligence Creation and Use**](https://cdn.sanity.io/files/dhoneoxg/production/41c592498246e817c9024e25ec8ce99ff8a9c41b.pdf) (PDF)
+- Collection discovery, research tools and audiovisual access platforms that:
+  - provide content incorporating AI-generated scene descriptions, summaries and technical metadata to support analysis and interpretation
+  - support discovery through AI-enhanced search, indexing, ranking and other retrieval capabilities.
+- Tools and datasets that use Graph databases and conversational interfaces providing AI‑generated insights and relationships.
+
+## Monitoring and safeguards
+
+The NFSA applies governance, oversight and risk management practices to ensure that AI is used responsibly, transparently and in alignment with government policy, technical standards, public value and community expectations.
+
+Key safeguards include:
+
+- Monitoring, review and case-by-case assessment of AI use to support governance, accountability, risk management and alignment with government policy, organisational priorities and intended outcomes.
+- Classification, labelling and stewardship of data assets to ensure appropriate controls are applied including privacy, copyright, cultural sensitivities, security requirements and access restrictions.
+- Additional protections for sensitive, restricted or embargoed material, including culturally sensitive collections and First Nations content. Restricted or embargoed First Nations material is never processed using AI, and we undertake initiatives involving culturally sensitive collections in partnership with communities and guided by appropriate cultural protocols.
+- Active identification, assessment and management of AI-related risks and opportunities, including privacy, information security, cyber security and intellectual property considerations.
+- Staff training, human oversight of AI-generated outputs, and the use of approved tools and technologies to support safe, ethical and compliant use of AI.
+- Ongoing review of extant and emerging AI technologies and capabilities to inform future use and continuous improvement.
+
+# Governance and accountability
+
+Governance and accountability for the use of AI technologies are embedded through alignment with the Australian Government’s [_Policy for the responsible use of AI in government_](https://www.digital.gov.au/ai/ai-in-government-policy) and supported by clear principles, internal frameworks and practices relating to data governance and risk management.
+
+All AI use complies with applicable legislation, including privacy, copyright and information management requirements, and is subject to case‑by‑case oversight.
+
+We maintain accountability through defined governance structures, review and ensuring AI is used responsibly, transparently and in line with public expectations.
+
+## Key roles
+
+The NFSA Chief Digital + Data Officer (CDO) is the Chief AI Officer (CAIO). As part of the [ _AI Plan for the Australian Public Service 2025_](https://www.digital.gov.au/policy/ai/australian-public-service-ai-plan-2025), the CAIO will drive adoption, advocate for strategic change and lead AI transformation in the organisation.
+
+The NFSA has appointed an Accountable Official (AO) for AI use within the organisation. The AO is responsible for establishing the governance arrangements that support compliance with the requirements of the [_Policy for the Responsible Use of AI in Government_](https://www.digital.gov.au/ai/ai-in-government-policy).
+
+## Statement review and updates
+
+The NFSA reviews and updates this Transparency Statement annually, whenever significant changes are made to our approach to AI, or when new factors materially impact the statement’s accuracy.
+
+**This statement was last updated in November 2026**.
+
+## Contact
+
+For further enquiries about this statement, please [contact us](https://www.nfsa.gov.au/about/contact-us).
