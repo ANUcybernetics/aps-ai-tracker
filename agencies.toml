@@ -338,6 +338,8 @@ size = "small"
 scope = "mandatory"
 portfolio = "Health, Disability and Ageing"
 url = "https://www.arpansa.gov.au/about-us/corporate-publications/arpansas-artificial-intelligence-transparency-statement"
+browser = true
+browser_reason = "Akamai Bot Manager interstitial (bm-verify JavaScript challenge)"
 
 [[agencies]]
 name = "Australian Reinsurance Pool Corporation"
@@ -458,6 +460,8 @@ size = "medium"
 scope = "voluntary"
 portfolio = "Employment and Workplace Relations"
 url = "https://www.comcare.gov.au/about/forms-pubs/docs/pubs/corporate-publications/ai-transparency-statement"
+browser = true
+browser_reason = "Akamai Bot Manager interstitial (bm-verify JavaScript challenge)"
 
 [[agencies]]
 name = "Commonwealth Director of Public Prosecutions"
@@ -546,6 +550,8 @@ size = "medium"
 scope = "mandatory"
 portfolio = "Industry, Science and Resources"
 url = "https://www.industry.gov.au/publications/artificial-intelligence-transparency-statement"
+browser = true
+browser_reason = "Akamai Bot Manager interstitial (bm-verify JavaScript challenge)"
 
 [[agencies]]
 name = "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts"
@@ -981,6 +987,8 @@ size = "small"
 scope = "mandatory"
 portfolio = "Employment and Workplace Relations"
 url = "https://www.safeworkaustralia.gov.au/about-us/corporate-publications-and-resources/ai-transparency-statement"
+browser = true
+browser_reason = "Akamai Bot Manager interstitial (bm-verify JavaScript challenge)"
 
 [[agencies]]
 name = "Screen Australia"
@@ -997,6 +1005,8 @@ size = "micro"
 scope = "mandatory"
 portfolio = "Employment and Workplace Relations"
 url = "https://www.seacare.gov.au/about-us/forms-and-publications/documents/publications/corporate-publications/ai-transparency-statement"
+browser = true
+browser_reason = "Akamai Bot Manager interstitial (bm-verify JavaScript challenge)"
 
 [[agencies]]
 name = "Services Australia"
