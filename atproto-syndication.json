@@ -393,6 +393,11 @@
     "cid": "bafyreiexsrrfqzcpvsaavegvrhpibqnd5eyxaswi6qucx7getyn2sf2qti",
     "syndicatedAt": "2026-12-07T16:22:39.654Z"
   },
+  "ART-20261211T160221Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4frk6mpjc2d",
+    "cid": "bafyreibw4ietaripbfkt5cpiaafb4qdmohcofbo6nmnwbsqaj5ix76gpbu",
+    "syndicatedAt": "2026-12-11T16:06:34.741Z"
+  },
   "ASIC-20251111T061258Z": {
     "seeded": true
   },
@@ -584,6 +589,11 @@
   },
   "CDPP-20260501T002837Z": {
     "seeded": true
+  },
+  "CDPP-20261211T160221Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4frk6xtxm2n",
+    "cid": "bafyreienyvwnmgmz2tofhvzvormzqu5ybcphvxlpmjywrocv2fxbvwqfmy",
+    "syndicatedAt": "2026-12-11T16:06:35.114Z"
   },
   "CER-20251203T100824Z": {
     "seeded": true
@@ -918,6 +928,11 @@
     "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n3mo5jsm2n2p",
     "cid": "bafyreid6lex2sznzlbsx7nmyqk7bookxnihbzczpq7gtqorxjucygygks4",
     "syndicatedAt": "2026-12-01T16:29:15.563Z"
+  },
+  "ERA-20261211T160221Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4frk7d6b22r",
+    "cid": "bafyreidvzsumltpovnlteonxtxa7eedvuhcuj6rqf7gxtfnxisjm3godfu",
+    "syndicatedAt": "2026-12-11T16:06:35.475Z"
   },
   "FCA-20260403T231233Z": {
     "seeded": true
@@ -1374,6 +1389,11 @@
     "cid": "bafyreidjrldlmwgg2asrprgo5tcknic3tnqede5apctt3hyprrrataanv4",
     "syndicatedAt": "2026-08-05T17:40:11.520Z"
   },
+  "NDIA-20261211T022246Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4frk5wgmo2b",
+    "cid": "bafyreibojpqw7w3fk3fllnea45bazr4vp46pdmiaptgsuawc2cexhkdsri",
+    "syndicatedAt": "2026-12-11T16:06:34.014Z"
+  },
   "NDISQSC-20251111T061258Z": {
     "seeded": true
   },
@@ -1419,6 +1439,11 @@
   },
   "NFSA-20260903T073353Z": {
     "seeded": true
+  },
+  "NFSA-20261211T022236Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4frk5lc6c2r",
+    "cid": "bafyreifiwuuyagxzqwkzwcajyjogpaf4ta4dnyh6dyel724yb6undlxqe4",
+    "syndicatedAt": "2026-12-11T16:06:33.649Z"
   },
   "NHFB-20251111T061258Z": {
     "seeded": true
@@ -1550,6 +1575,11 @@
   },
   "OCO-20260504T100158Z": {
     "seeded": true
+  },
+  "OCO-20261211T022246Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4frk6bmzf25",
+    "cid": "bafyreicohge4pskprtshzr4zc2ftsrcn3yxzkihw6pwi43uzar3yd2746a",
+    "syndicatedAt": "2026-12-11T16:06:34.377Z"
   },
   "OIGAC-20260226T005742Z": {
     "seeded": true
