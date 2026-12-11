@@ -8,11 +8,11 @@ title: Seacare Authority's AI Transparency Statement | Seafarers Safety, Rehabil
 
 # Seacare Authority's AI Transparency Statement
 
-The Seacare Authority acknowledges the Digital Transformation Agency's [Policy for the Responsible Use of Artificial Intelligence (AI) in Government](https://www.digital.gov.au/policy/ai/policy) (the Policy), which establishes the Australian Government's approach to the safe and ethical use of AI.
+The Seacare Authority acknowledges the Digital Transformation Agency's [Policy for the Responsible Use of Artificial Intelligence (AI) in Government ](https://www.digital.gov.au/policy/ai/policy) (the Policy), which establishes the Australian Government's approach to the safe and ethical use of AI.
 
 The Seacare Authority is not a body corporate and does not employ its own staff. Instead, Comcare provides the Seacare Authority with the necessary systems, services, and secretariat support to enable it to carry out its functions effectively. As the Seacare Authority relies on Comcare for these services, the Seacare Authority's AI governance aligns with Comcare's AI Transparency Statement.
 
-For details on Comcare's approach to AI use, please refer to [Comcare's AI Transparency Statement](https://www.comcare.gov.au/about/forms-pubs/docs/pubs/corporate-publications/ai-transparency-statement)
+For details on Comcare's approach to AI use, please refer to [Comcare's AI Transparency Statement ](https://www.comcare.gov.au/about/forms-pubs/docs/pubs/corporate-publications/ai-transparency-statement)
 
 This statement was **published in February 2025 and reviewed in April 2026**. It will be reviewed annually, or earlier if there is a material change to Seacare’s use of AI.
 

@@ -9,7 +9,7 @@ title: AI Transparency Statement | Comcare
 
 ______________________________________________________________________
 
-Comcare acknowledges the Digital Transformation Agency's [Policy for the responsible use of Artificial Intelligence (AI) in government](https://www.digital.gov.au/policy/ai/policy) (the Policy) that sets the approach for the use of AI by government.
+Comcare acknowledges the Digital Transformation Agency's [Policy for the responsible use of Artificial Intelligence (AI) in government ](https://www.digital.gov.au/policy/ai/policy) (the Policy) that sets the approach for the use of AI by government.
 
 While the Policy is not a mandatory requirement for Comcare, we are committed to the safe, ethical and responsible use of AI. Comcare believes transparency is critical to building public trust.
 
@@ -37,3 +37,5 @@ This statement was **published in February 2025 and reviewed in April 2026**. It
 ## Contact us
 
 Comcare's Chief Information Office is designated as the accountable official under the Policy. If you have any enquiries about this statement, please contact us via the details on the [contact us](https://www.comcare.gov.au/about/contact/contact-us) page of this website.
+
+Website Feedback

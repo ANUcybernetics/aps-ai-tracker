@@ -34,17 +34,21 @@ We review this statement at least annually and update it when our use of AI chan
 
 ## Our use of AI
 
+\_\_ Link copied
+
 We use AI to support staff to work more effectively and efficiently, and to deliver better outcomes. Most departmental use supports internal business activities such as drafting, summarising, analysis and information retrieval.
 
 Some areas of the department use AI for more technical purposes. For example, Australia’s AI Safety Institute has specialised AI uses it deploys as part of its remit. These include research and testing of frontier AI capabilities in secure environments to inform government on AI capabilities, risks and harms.
 
 The department provides advice, delivers programs and makes decisions that can affect people and businesses. Staff remain responsible for decisions and advice. They review AI-generated content before it is used and treat AI outputs as drafts or starting points for further research – not for decision-making.
 
-Our approach aligns with the [Guidance for AI Adoption](https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-implementation-guidance). This guidance sets out 6 essential practices for safe and responsible AI use. We also align with the Digital Transformation Agency’s [Policy for the responsible use of AI in government (Version 2.0)](https://www.digital.gov.au/policy/ai/policy).
+Our approach aligns with the [Guidance for AI Adoption \_\_(external link)](https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-implementation-guidance). This guidance sets out 6 essential practices for safe and responsible AI use. We also align with the Digital Transformation Agency’s [Policy for the responsible use of AI in government (Version 2.0)\_\_(external link)](https://www.digital.gov.au/policy/ai/policy).
 
 Across the department, we use approved AI tools for targeted purposes, including routine business tasks, information analysis and specialist technical work. This helps staff focus on more complex, high-value work.
 
 ## Our role in supporting AI adoption in Australia
+
+\_\_ Link copied
 
 In addition to our internal use of AI, we support the safe and responsible adoption of AI across Australia. This national role is separate from how we use AI in departmental operations.
 
@@ -58,6 +62,8 @@ The [National AI Centre (NAIC)](https://www.industry.gov.au/science-technology-a
 
 ## Why we use AI
 
+\_\_ Link copied
+
 We use AI to improve how we deliver policy, information, services and outcomes for Australians.
 
 It helps us:
@@ -70,6 +76,8 @@ Our use of AI complements our broader role in supporting Australia’s adoption 
 
 ## How AI supports our work
 
+\_\_ Link copied
+
 Our current approach focuses on keeping staff in control of AI-assisted work. AI supports tasks such as drafting, summarising, research and analysis, and information retrieval, but staff remain accountable for how they use these outputs.
 
 When we use AI:
@@ -78,7 +86,7 @@ When we use AI:
 - AI supports, but does not replace, human judgement
 - staff remain accountable for decisions and advice.
 
-Our use of AI aligns with the [Australian Government classification system](https://www.digital.gov.au/policy/ai/resources/use-classification). The system groups AI by:
+Our use of AI aligns with the [Australian Government classification system \_\_(external link)](https://www.digital.gov.au/policy/ai/resources/use-classification). The system groups AI by:
 
 - how it is used (called ‘usage patterns’)
 - where it is used (called ‘domains’).
@@ -133,6 +141,8 @@ We use AI to support the management and delivery of grants, programs and other d
 
 ## Use of AI that affects the public
 
+\_\_ Link copied
+
 Members of the public do not currently interact directly with our AI systems. We do not use AI to make decisions or take actions that directly affect individuals or businesses without human review.
 
 Where we use AI, it:
@@ -153,6 +163,8 @@ We will update this statement if our use of AI changes, including if AI directly
 
 ## Governance and oversight
 
+\_\_ Link copied
+
 We have governance arrangements to support the safe and responsible use of AI. These arrangements help us monitor, review and oversee AI use.
 
 ### AI Governance Committee
@@ -166,19 +178,23 @@ Our AI Governance Committee (AIGC) provides central oversight for AI use across 
 
 ### AI Accountable Official
 
-Our Chief Information Officer is the AI Accountable Official. This role implements the [Policy for the responsible use of AI in government (Version 2.0)](https://www.digital.gov.au/policy/ai/policy) and ensures appropriate governance, oversight and risk management.
+Our Chief Information Officer is the AI Accountable Official. This role implements the [Policy for the responsible use of AI in government (Version 2.0)\_\_(external link)](https://www.digital.gov.au/policy/ai/policy) and ensures appropriate governance, oversight and risk management.
 
 ### Chief AI Officer
 
-We have appointed a Chief AI Officer in line with the [APS AI Plan](https://www.digital.gov.au/policy/ai/australian-public-service-ai-plan-2025). This role provides strategic leadership for safe and effective AI adoption. The Chief AI Officer works with the accountable official to support appropriate safeguards. The role is held by the Head of Technology and Digital Policy Division.
+We have appointed a Chief AI Officer in line with the [APS AI Plan \_\_(external link)](https://www.digital.gov.au/policy/ai/australian-public-service-ai-plan-2025). This role provides strategic leadership for safe and effective AI adoption. The Chief AI Officer works with the accountable official to support appropriate safeguards. The role is held by the Head of Technology and Digital Policy Division.
 
 ## Managing risks and safeguards
 
+\_\_ Link copied
+
 We assess new uses of AI before they are introduced. This includes considering risks and impacts. AI can produce inaccurate, incomplete or biased information. We manage these risks through governance, staff training and guidance, and human review of AI-generated content.
 
-We also consider cyber security, privacy, records management and information access requirements when using AI. This includes our obligations under the [Privacy Act 1988](https://www.legislation.gov.au/C2004A03712/latest/text), [Archives Act 1983](https://www.legislation.gov.au/C2004A02796/latest/text) and [Freedom of Information Act 1982](https://www.legislation.gov.au/C2004A02562/latest/text).
+We also consider cyber security, privacy, records management and information access requirements when using AI. This includes our obligations under the [Privacy Act 1988 \_\_(external link)](https://www.legislation.gov.au/C2004A03712/latest/text), [Archives Act 1983 \_\_(external link)](https://www.legislation.gov.au/C2004A02796/latest/text) and [Freedom of Information Act 1982 \_\_(external link)](https://www.legislation.gov.au/C2004A02562/latest/text).
 
 ## Monitoring and review
+
+\_\_ Link copied
 
 We monitor how AI tools are used across the department. This includes whether they continue to meet business needs, staff feedback, and issues that may affect safe and effective use.
 
@@ -190,17 +206,23 @@ We will update this statement when our use of AI changes.
 
 ## Our commitment
 
+\_\_ Link copied
+
 We are committed to using AI safely, responsibly and transparently.
 
 ## More information
 
+\_\_ Link copied
+
 [Learn more about our corporate governance and integrity controls \_\_](https://www.industry.gov.au/corporate-governance)
 
-[Read NAIC's Guidance for AI Adoption \_\_](https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices)
+[Read NAIC's Guidance for AI Adoption \_\_(external link)](https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices)
 
 [Read Australia's AI Ethics Principles \_\_](https://www.industry.gov.au/publications/australias-ai-ethics-principles)
 
 ## Contact us
+
+\_\_ Link copied
 
 \_\_
 

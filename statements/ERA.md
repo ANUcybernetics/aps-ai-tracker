@@ -1,7 +1,7 @@
 ---
 abbr: ERA
 agency: External Reporting Australia
-last_updated_text: 26 Nov 2026
+last_updated_text: 11 Dec 2026
 source_url: https://www.era.gov.au/artificial-intelligence-ai-transparency-statement
 title: Artificial Intelligence (AI) transparency statement | External Reporting Australia
 ---
@@ -10,7 +10,7 @@ title: Artificial Intelligence (AI) transparency statement | External Reporting 
 
 ![](https://www.era.gov.au/themes/custom/era/dist/assets/banner/banner-artwork-small.svg)
 
-## Updated 1 December 2026
+## Updated 11 December 2026
 
 This statement is published by ERA in accordance with requirements set out in the Digital Transformation Agency’s (DTA) [**Policy for responsible use of AI in government**](https://www.digital.gov.au/policy/ai/policy).
 
@@ -62,7 +62,7 @@ We will only use AI in accordance with relevant legislation, frameworks and poli
 
 ### **Accountable officials**
 
-AASB‑AUASB Managing Director, Chief Operating Officer and Business Services Manager are the accountable officials responsible for ensuring compliance with all AI obligations.
+ERA Managing Director, Chief Operating Officer and Corporate Services Manager are the accountable officials responsible for ensuring compliance with all AI obligations.
 
 ### **Transparency statement**
 
@@ -171,7 +171,7 @@ We also use AI in line with applicable requirements relating to the ERA Code of 
 
 ### Accountable officials
 
-ERA’s Managing Director, Chief Executive Officer and Business Services Manager are the accountable officials responsible for overseeing compliance with ERA’s AI obligations.
+ERA’s Managing Director, Chief Executive Officer and Corporate Services Manager are the accountable officials responsible for overseeing compliance with ERA’s AI obligations.
 
 ### Review of this statement
 
