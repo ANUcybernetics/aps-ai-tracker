@@ -155,7 +155,7 @@ portfolio = "Foreign Affairs and Trade"
 url = "https://www.aciar.gov.au/artificial-intelligence"
 manual = true
 manual_reason = "Cloudflare managed challenge (cf-mitigated: challenge)"
-last_verified = "2026-11-09"
+last_verified = "2026-12-11"
 
 [[agencies]]
 name = "Australian Commission on Safety and Quality in Health Care"
@@ -182,7 +182,7 @@ portfolio = "Treasury"
 url = "https://www.accc.gov.au/about-us/accc-role-and-structure/governance-and-accountability/artificial-intelligence-ai-transparency-statement"
 manual = true
 manual_reason = "Akamai edge 403 (Access Denied) on every path, /robots.txt included; the browser fetch is blocked too"
-last_verified = "2026-10-26"
+last_verified = "2026-12-11"
 
 [[agencies]]
 name = "Australian Criminal Intelligence Commission"
@@ -254,10 +254,10 @@ abbr = "AIFS"
 size = "small"
 scope = "mandatory"
 portfolio = "Social Services"
-url = "https://aifs.gov.au/main/policies/ai-transparency-statement"
+url = "https://aifs.gov.au/compliance-reporting/ai-transparency-statement"
 manual = true
 manual_reason = "Cloudflare WAF rule; a flat 403 with no challenge offered"
-last_verified = "2026-11-02"
+last_verified = "2026-12-11"
 
 [[agencies]]
 name = "Australian Institute of Health and Welfare"
@@ -580,7 +580,7 @@ portfolio = "Prime Minister and Cabinet"
 url = "https://www.pmc.gov.au/about-us/accountability-and-reporting/corporate-reporting/artificial-intelligence-transparency-statement"
 manual = true
 manual_reason = "Imperva Incapsula JavaScript challenge"
-last_verified = "2026-11-09"
+last_verified = "2026-12-11"
 
 [[agencies]]
 name = "Domestic, Family and Sexual Violence Commission"
@@ -615,7 +615,7 @@ portfolio = "Attorney-General's"
 url = "https://www.fedcourt.gov.au/about/corporate-information/ai-statement"
 manual = true
 manual_reason = "Cloudflare managed challenge (cf-mitigated: challenge)"
-last_verified = "2026-11-09"
+last_verified = "2026-12-11"
 
 [[agencies]]
 name = "Food Standards Australia New Zealand"
@@ -779,8 +779,11 @@ size = "extra-large"
 scope = "voluntary"
 portfolio = "Health, Disability and Ageing"
 url = "https://www.ndis.gov.au/strategies/artificial-intelligence-ai"
+# The statement itself is a DOCX linked from this page; the processor reads
+# only HTML and PDF, so convert it to HTML (pandoc) before running process_raw.
 manual = true
 manual_reason = "Cloudflare managed challenge"
+last_verified = "2026-12-11"
 
 [[agencies]]
 name = "National Emergency Management Agency"
@@ -893,7 +896,7 @@ portfolio = "Attorney-General's"
 url = "https://www.ombudsman.gov.au/about/ai-transparency-statement"
 manual = true
 manual_reason = "Cloudflare managed challenge (cf-mitigated: challenge)"
-last_verified = "2026-11-09"
+last_verified = "2026-12-11"
 
 [[agencies]]
 name = "Office of the Inspector-General of Aged Care"

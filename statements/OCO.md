@@ -25,8 +25,9 @@ This statement explains:
 
 The Office currently uses specific AI tools to make our work more efficient. This helps staff to focus on more complex and meaningful work. Currently, the Office uses AI for the following activities:
 
-1. To create a short summary of complaints to the Office. This summary is used to help us find the right team and staff member to assist with the complaint (“allocation”), and to help us prioritise the most urgent complaints (“triage”). These summaries are never used to make a decision about what action to take in relation to a complaint.
+1. To create a short summary of complaints to the Office. This summary may be used to help us quickly understand your concerns when you call us, find the right team and staff member to assist with the complaint (“allocation”), and to help us prioritise the most urgent complaints (“triage”). These summaries are never used to make a decision about what action to take in relation to a complaint.
 1. To populate complaint forms from information we receive by letter or email. This helps minimise manual data entry. These suggestions must be confirmed by an Officer before they are recorded.
+1. As a productivity support for non-operational, non-sensitive matters. This means helping us with activities that are not sensitive and are not related to a specific complaint, report, investigation, inspection, or disclosure. This includes activities like open-source research, preparing internal documents, meeting administration, and non-case related email.
 1. To support security monitoring of our ICT systems. This AI is embedded into the monitoring software we use, and uses machine learning to help us identify new security threats.
 1. To support development and programming. This is limited to staff involved in developing new ICT capabilities in the Office and supports them with code completion.
 1. We use Text-to-Speech software to support the creation of internal training materials based on a human generated text script.

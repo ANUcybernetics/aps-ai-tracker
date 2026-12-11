@@ -1,8 +1,7 @@
 ---
 abbr: AIFS
 agency: Australian Institute of Family Studies
-final_url: https://aifs.gov.au/compliance-reporting/ai-transparency-statement
-source_url: https://aifs.gov.au/main/policies/ai-transparency-statement
+source_url: https://aifs.gov.au/compliance-reporting/ai-transparency-statement
 title: AI transparency statement | Australian Institute of Family Studies
 ---
 
@@ -91,8 +90,9 @@ Change history
 
 ## Change history
 
-| Date            | Note                                              |
-| --------------- | ------------------------------------------------- |
-| 29 October 2025 | Clarified AI training is mandatory for all staff. |
-| 23 June 2025    | Statement review. No changes.                     |
-| 2 December 2024 | Initial release.                                  |
+| Date             | Note                                              |
+| ---------------- | ------------------------------------------------- |
+| 16 November 2026 | Statement review. No changes.                     |
+| 29 October 2025  | Clarified AI training is mandatory for all staff. |
+| 23 June 2025     | Statement review. No changes.                     |
+| 2 December 2024  | Initial release.                                  |
