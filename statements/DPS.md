@@ -1,14 +1,14 @@
 ---
 abbr: DPS
 agency: Department of Parliamentary Services
-last_updated_text: 13 February 2026
+last_updated_text: 14 December 2026
 source_url: https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Department_of_Parliamentary_Services/Publications/AI_Transparency_Statement
 title: "DPS AI Transparency Statement\n        \n     – Parliament of Australia"
 ---
 
 # DPS AI Transparency Statement
 
-- [DPS AI transparency statement (PDF, 286 KB)](https://static.aph.gov.au/-/media/05_About_Parliament/54_Parliamentary_Depts/543_DPS/Publication/DPS_AI_transparency_statement.pdf?rev=4a9c12ddaf0c4a22bf25cbd44a4b7726&hash=C5A61F6A24BC1C8C8066957C9F8BBE9F)
+- [DPS AI transparency statement (PDF, 590 KB)](https://static.aph.gov.au/-/media/05_About_Parliament/54_Parliamentary_Depts/543_DPS/Publication/DPS_AI_transparency_statement.pdf?rev=c2ec3649409e454581bf3dc640e2f3d5&hash=22DD57A4849C9AE72D6C4C980413029A)
 
 ## Introduction
 

@@ -10,7 +10,7 @@ title: Artificial Intelligence (AI) Transparency Statement | Department of Veter
 
 Last updated
 
-29 October 2026
+14 December 2026
 
 1. Our Approach to AI
 1. Robust AI Governance
@@ -98,9 +98,13 @@ DVA currently has AI technology deployed to support:
 
 DVA expects the technology that supports our digital ecosystem to continue evolving and with AI playing an increasing role in enhancing digital capabilities, efficiency and service delivery.
 
-DVA continues to pilot a prototype AI-assisted Claims Document Reader tool, developed by DVA within the GovAI Platform. The GovAI Platform, provided by the Department of Finance, provides access to a range of third-party AI models and tools. DVA uses the GovAI Platform to support the development and deployment of the Claims Document Reader tool. The tool helps staff identify, organise and review relevant information contained within claim documents, supporting more timely and consistent claims processing while retaining human oversight.
+DVA continues to pilot the Claims Document Reader, an AI-assisted tool developed by DVA using the Department of Finance’s GovAI platform. The Reader helps staff identify, organise and review information in claim documents. It supports claims processing while retaining human oversight. DVA staff remain responsible for checking the evidence and making all claims decisions.
 
-The pilot supported by RSL Queensland uses an informed client consent model to ensure participants understand the purpose of the tool, what claims information may be used during the pilot and how AI-enabled technologies may interact with information. The pilot is testing the suitability of the tool to assist staff in processing claims. The tool does not provide guidance on what a claims decision should be, make decisions or determine claim outcomes. Delegates continue to assess the evidence directly and make decisions, based on their assessment of all the material before them and not solely on information organised by the tool. Responsibility for all claims decisions remain with trained delegates.
+The GovAI platform provides access to third-party AI models and supporting services. The use of these services is governed by applicable privacy, security and information-handling requirements.
+
+The initial pilot, supported by RSL Queensland, used an informed consent model so participating veterans understood the purpose of the tool and how their claim information would be used. The pilot tested the suitability of the Reader to assist staff in processing claims. The Reader does not make or recommend claims decisions or determine entitlements. Delegates remain responsible for assessing the evidence and making all claims decisions.
+
+Following the initial pilot supported by RSL Queensland, DVA has expanded the Claims Document Reader pilot to veterans who have submitted an Initial Liability claim. Participation in the expanded pilot is voluntary, and eligible veterans can volunteer to participate through MyService. Veterans who choose not to participate will continue to have their claims processed under existing arrangements.
 
 More information on the [DVA AI Claims Document Reader Pilot](https://www.dva.gov.au/about-us/corporate-governance/artificial-intelligence-ai-transparency-statement/claims-document-reader-pilot) is available on the DVA website.
 
