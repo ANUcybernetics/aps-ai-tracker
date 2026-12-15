@@ -1,6 +1,7 @@
 ---
 abbr: HEALTHDIRECT
 agency: Healthdirect Australia
+final_url: https://www.healthdirect.gov.au/artificial-intelligence-ADM-transparency-statement
 last_updated_text: December 2026
 source_url: https://www.healthdirect.gov.au/artificial-intelligence-transparency-statement
 title: Artificial Intelligence (AI) and Automated Decision-Making (ADM) Transparency
