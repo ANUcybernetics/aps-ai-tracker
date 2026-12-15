@@ -125,6 +125,11 @@ abbr = "ACCC"
 date = "2026-09-12"
 reason = "Akamai 'Access Denied' block page served with a 200"
 
+[[quarantine]]
+abbr = "AASB"
+date = "2026-12-15"
+reason = "'website temporarily unavailable' notice pointing to the Federal Register of Legislation and AUASB, not the statement"
+
 [[confirmed]]
 abbr = "AEC"
 date = "2025-11-12T10:16"
