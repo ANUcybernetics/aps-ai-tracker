@@ -809,6 +809,11 @@
     "cid": "bafyreif5xehxg4z4tjnqn5pwf37abo5362fwhq5n6ml2skfee7xicnrdg4",
     "syndicatedAt": "2026-08-19T17:35:57.909Z"
   },
+  "DPS-20261215T162715Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4punhny6f24",
+    "cid": "bafyreie467kchp5vdfqg3j57ysyqc5ooufgv326lmqzdpyeudrtqv73gzm",
+    "syndicatedAt": "2026-12-15T16:28:43.495Z"
+  },
   "DSS-20251111T061258Z": {
     "seeded": true
   },
