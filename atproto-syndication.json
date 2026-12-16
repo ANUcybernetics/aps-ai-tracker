@@ -801,6 +801,11 @@
   "DITRDCA-20260226T005742Z": {
     "seeded": true
   },
+  "DITRDCA-20261216T162351Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4sew6jlig2v",
+    "cid": "bafyreidptxxjvoyyk2nwiqh3dyloxughnfzhkhelshf42hh6cqwoxkc2wy",
+    "syndicatedAt": "2026-12-16T16:25:15.257Z"
+  },
   "DPS-20260627T174615Z": {
     "seeded": true
   },
