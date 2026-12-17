@@ -798,6 +798,11 @@
     "cid": "bafyreigmapxtghcmfcvrsvb5lvipanvazrp7gmhjw6gfgmk3diypykefcy",
     "syndicatedAt": "2026-08-25T17:31:56.398Z"
   },
+  "DISR-20261217T162531Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4uvhuvddl2w",
+    "cid": "bafyreihndldj7rygliujqk7ebmd7brpz2bd3z3i4eo67bk22uu26jlxjdq",
+    "syndicatedAt": "2026-12-17T16:26:48.477Z"
+  },
   "DITRDCA-20260226T005742Z": {
     "seeded": true
   },
@@ -1543,6 +1548,11 @@
   },
   "NZEA-20260915T172049Z": {
     "seeded": true
+  },
+  "NZEA-20261217T162531Z": {
+    "uri": "at://did:plc:yhnshyrc2iev6z65u3uraon4/app.bsky.feed.post/3n4uvhvasnx2w",
+    "cid": "bafyreibvhvgunjcan6mrfoamrpdyzmy42kbzscx4wttm6bsc4tbnb3b5a4",
+    "syndicatedAt": "2026-12-17T16:26:48.853Z"
   },
   "OAIC-20251111T061258Z": {
     "seeded": true
