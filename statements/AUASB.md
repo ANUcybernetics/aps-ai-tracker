@@ -1,75 +1,85 @@
 ---
 abbr: AUASB
 agency: Auditing and Assurance Standards Board
-final_url: https://www.auasb.gov.au/archive/historic-information-about-auasb/artificial-intelligence-ai-transparency-statement/
+final_url: https://www.era.gov.au/
 source_url: https://www.auasb.gov.au/about-auasb/artificial-intelligence-ai-transparency-statement/
-title: Artificial Intelligence (AI) transparency statement
+title: External Reporting Australia | External Reporting Australia
 ---
 
-[ ![Australian Government - External Reporting Australia](https://www.auasb.gov.au/images/era-logo.png) ](https://www.auasb.gov.au/)
+# External Reporting Australia
 
-# Artificial Intelligence (AI) transparency statement
+ERA sets Australia’s accounting, sustainability reporting, and auditing and assurance standards, so Australian entities report information that is relevant, reliable and comparable.
 
-Updated 2 October 2026
+[About ERA](https://www.auasb.gov.au/about-era)
 
-This statement is published by the AASB and AUASB in accordance with requirements set out in the Digital Transformation Agency’s (DTA) [Policy for responsible use of AI in government](https://www.digital.gov.au/policy/ai/policy).
+![](https://www.auasb.gov.au/themes/custom/era/dist/assets/banner/banner-artwork-large.svg)
 
-Consistent with the DTA policy we have applied the following definition provided by the Organisation for Economic Co‑operation and Development (OECD):
+## Our standards boards
 
-_“An AI system is a machine‑based system that, for explicit or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments. Different AI systems vary in their levels of autonomy and adaptiveness after deployment.”_
+- [Australian Accounting Standards Board (AASB)](https://www.auasb.gov.au/about-era/governance/boards/australian-accounting-standards-board)
 
-## **Our approach to AI adoption and use**
+AASB develops and maintains Australian Accounting Standards and contributes to the development of high-quality international accounting standards
 
-We are adopting and utilising AI in a manner that enhances and supports our work while ensuring its safe, ethical and responsible use. We are doing so within existing frameworks and legislation relevant to Australian Government use of AI, including those relating to:
+- [Australian Sustainability Standards Board (ASSB)](https://www.auasb.gov.au/about-era/governance/boards/australian-sustainability-reporting-standards-board)
 
-- the AASB – AUASB Code of Conduct
-- the Australian Public Service (APS) Values and Code of Conduct
-- data governance
-- privacy and
-- cyber security.
+ASSB sets Australian Sustainability Standards, contributes to international sustainability standard-setting, and provides expert technical advice on…
 
-All AI systems are recorded in our internal **AI Register** , which tracks purpose, risk classification, monitoring activities and audit evidence.
+- [Australian Auditing and Assurance Standards Board (AAASB)](https://www.auasb.gov.au/about-era/governance/boards/australian-auditing-and-assurance-standards-board)
 
-## **How we use AI**
+AAASB sets Australian Auditing and Assurance Standards, contributes to the development of international auditing and assurance standards
 
-In accordance with the DTA Classification system for AI use, we may use AI as follows:
+## Find a standard
 
-### **Usage patterns**
+[ Read More ](https://www.auasb.gov.au/standards)
 
-- **Analytics for insights** – to identify, produce or understand insights within structured or unstructured materials via comprehensive data analysis, predictive modelling and/or reporting tools.
-- **Workplace Productivity** – to automate routine tasks, manage workflows, and facilitate communication.
+Read, search and cite current and past standards in our two portals.
 
-### **Domains**
+- ![](https://www.auasb.gov.au/sites/default/files/styles/civictheme_navigation_card/public/era-mock/aasb-standards-portal.png?itok=W0C8CHR3)
 
-- **Research** – to process complex datasets, simulate experiments, predict outcomes, and enhance review and evaluation processes.
-- **Corporate and\*\*\*\*policy** – to support corporate and policy functions by evaluating the usefulness and effectiveness to improve operational efficiency.
+[AASB Standards Portal](https://standards.aasb.gov.au/)
 
-In 2025, AASB and AUASB, following the Australian Government’s trials of a generative AI service (Microsoft 365 Copilot), made the product available to all staff.
+Accounting and Sustainability reporting standards, interpretations and guidance.
 
-We do not propose using AI where the public may directly interact with—or be significantly impacted by–it without a human intermediary or intervention
+- ![](https://www.auasb.gov.au/sites/default/files/styles/civictheme_navigation_card/public/images/2026-11/ASSB-standards-portal.png?itok=kHlA0ckf)
 
-## **Governance processes**
+[ASSB Standards Portal](https://standards.aasb.gov.au/)
 
-We maintain an internal policy on the use of AI, which applies to all employees and contractors. It is consistent with and supports the provisions of DTA policy and guidance and will be reviewed and updated to ensure it remains so.
+Accounting and Sustainability reporting standards, interpretations and guidance.
 
-All AI systems undergo a risk‑benefit assessment before entering production. We monitor the effectiveness of deployed AI systems on an ongoing basis and subsequent reassessments are conducted periodically or when triggered by significant changes such as model updates, new data sources, or incidents.
+- ![](https://www.auasb.gov.au/sites/default/files/styles/civictheme_navigation_card/public/images/2026-11/AAASB-standards-portal.png?itok=zQettlDT)
 
-Bias testing, human‑in‑the‑loop oversight, and mechanisms for stakeholders to contest decisions are also in place to protect against negative impacts as appropriate to the usage pattern.
+[AAASB Standards Portal](https://standards.auasb.gov.au/)
 
-## **Compliance**
+Auditing and assurance standards, guidance statements and bulletins.
 
-We will only use AI in accordance with relevant legislation, frameworks and policies, including the AASB – AUASB Code of Conduct, APS Values, data governance, privacy, cyber security and the _Policy for Responsible Use of AI in Government._
+## News
 
-### **Accountable officials**
+[ View all news ](https://www.auasb.gov.au/news)
 
-AASB‑AUASB Managing Director, Chief Operating Officer and Business Services Manager are the accountable officials responsible for ensuring compliance with all AI obligations.
+- 17 Dec 2026
 
-### **Transparency statement**
+[AASB and AUASB websites have been decommissioned](https://www.auasb.gov.au/news/aasb-and-auasb-websites-have-been-decommissioned)
 
-This transparency statement will be reviewed and updated if our approach to the use of AI changes significantly, and at least every 12 months. It is published on the AASB website and can be accessed from the main menu under “AI Transparency.”
+The AASB and AUASB websites have been decommissioned. Click arrow below to access links to archived copies of the sites.
 
-## **Contact us**
+- 10 Dec 2026
 
-If you have any questions about this statement, please contact enquiries@auasb.gov.au.
+[December ERA Update ](https://www.auasb.gov.au/news/december-era-update)
 
-Click [here ](https://www.auasb.gov.au/media/ctenxczf/aasb-auasb_ai_transparencystatement_12-25.pdf)to view pdf version of AI Transparency Statement.
+The December edition of ERA Update
+
+- 8 Dec 2026
+
+[Webinar: ERA & ISSB | Nature-related Disclosures](https://www.auasb.gov.au/news/webinar-era-issb-nature-related-disclosures-0)
+
+Hear directly from ISSB technical staff about the ISSB’s recently published Exposure Draft IFRS Sustainability Disclosure Practice Statement 1 Nature-related…
+
+ERA is established under the Australian Securities and Investments Commission Act 2001, as amended by the Treasury Laws Amendment (Financial Reporting System Reform) Act 2026. From 1 December 2026, the Australian Accounting Standards Board (AASB), Auditing and Assurance Standards Board (AUASB) and Financial Reporting Council (FRC) are brought together within ERA.
+
+ERA brings Australia’s external reporting standard-setting arrangements together within a single organisation, while maintaining dedicated standard-setting boards for the different areas of technical standard setting. The Government described the reform as creating a single body responsible for accounting, auditing and assurance, and sustainability standards.
+
+### Subscribe to the ERA reporting roundup
+
+Get the monthly roundup of new and amended standards, open consultations and board decisions in your inbox.
+
+[ Sign up](https://confirmsubscription.com/h/r/4515F3204B547FD02540EF23F30FEDED)

@@ -2,7 +2,7 @@
 abbr: NZEA
 agency: Net Zero Economy Authority
 final_url: https://www.nzea.gov.au/article/artificial-intelligence-transparency-statement
-last_updated_text: 10 July 2026
+last_updated_text: 08 December 2026
 source_url: https://www.nzea.gov.au/artificial-intelligence-transparency-statement
 title: Artificial Intelligence Transparency Statement | Net Zero Economy Authority
 ---
@@ -15,7 +15,7 @@ Policies
 
 The Net Zero Economy Authority (NZEA) recognises the potential of Artificial Intelligence (AI) to enhance efficiency, improve decision-making, and service delivery.
 
-The NZEA has aligned to the Digital Transformation Agency’s [ _Policy for the responsible use of AI in government._ ](https://www.digital.gov.au/sites/default/files/documents/2025-12/Policy%20for%20the%20responsible%20use%20of%20AI%20in%20Government%202.0_0.pdf)The policy has mandatory requirements about accountable officials and transparency statements.
+The NZEA has aligned to the Digital Transformation Agency’s [ __Policy for the responsible use of AI in government.__\_\_](https://www.digital.gov.au/sites/default/files/documents/2025-12/Policy%20for%20the%20responsible%20use%20of%20AI%20in%20Government%202.0_0.pdf) The policy has mandatory requirements about accountable officials and transparency statements.
 
 This statement details our implementation of the policy requirements.
 
@@ -36,17 +36,19 @@ The NZEA’s AI policy sets out the principles we have adopted, informed by Aust
 
 The NZEA’s AI policy sets out the acceptable use of AI.
 
-Across platforms and systems, AI must be used in a manner consistent with the [APS Values, Code of Conduct and Employment Principles.](https://www.apsc.gov.au/working-aps/integrity/integrity-resources/aps-values-code-conduct-and-employment-principles)
+Across platforms and systems, AI must be used in a manner consistent with the [ _APS Values, Code of Conduct and Employment Principles._](https://www.apsc.gov.au/working-aps/integrity/integrity-resources/aps-values-code-conduct-and-employment-principles)
 
-The NZEA measures AI usage against AI Usage Patterns as set out by the DTA. The NZEA’s implementation of AI is limited to web search, and an internal data and insights capability.
+The NZEA maintain an internal AI use case register to facilitate AI tool lifecycle management and ownership. Impact assessments are also undertaken before AI tool deployment.
 
-Staff review all AI tool outputs and treat them as drafts or starting points for further research, not for decision-making.
+The NZEA measures AI usage against AI Usage Patterns as set out by the DTA. The NZEA’s implementation of AI is categorised as _Workplace Productivity_ , and includes the use of Copilot for web search, general productivity and insights.
+
+AI tool output is reviewed by staff for before use as drafts or starting points for further analysis. AI output is not utilised for decision-making without human review. The public does not interact directly with NZEA’s AI tools.
 
 The NZEA provides guidance to staff, including training in AI fundamentals, to ensure an understanding of compliance and governance arrangements and requirements.
 
-## AI accountable official
+## AI Accountable Official
 
-Our Chief Information Officer is the accountable official responsible for carrying out the policy. The IT and Security team and the Executive Team support the accountable official.
+Our Chief Operating Officer is the accountable official responsible for carrying out the policy. The IT and Security team and the Executive Team support the accountable official.
 
 ## Our commitment
 
@@ -54,7 +56,7 @@ The NZEA will continuously refine and enhance our AI capabilities. We do this by
 
 This statement will evolve to align with technology changes, legislation, policy and governance best practices. We will review at least every 12 months and update it if our AI approach changes, or if anything materially impacts its accuracy.
 
-For further information on the NZEA’s AI governance and transparency please contact the NZEA at [itservicedesk@nzea.gov.au](mailto:itservicedesk@nzea.gov.au).
+For further information on the NZEA’s AI governance and transparency, or to report AI safety concerns please contact the NZEA at [_itservicedesk@nzea.gov.au_](mailto:itservicedesk@nzea.gov.au).
 
 ## Browse topics
 

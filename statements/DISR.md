@@ -42,7 +42,7 @@ Some areas of the department use AI for more technical purposes. For example, Au
 
 The department provides advice, delivers programs and makes decisions that can affect people and businesses. Staff remain responsible for decisions and advice. They review AI-generated content before it is used and treat AI outputs as drafts or starting points for further research – not for decision-making.
 
-Our approach aligns with the [Guidance for AI Adoption \_\_(external link)](https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-implementation-guidance). This guidance sets out 6 essential practices for safe and responsible AI use. We also align with the Digital Transformation Agency’s [Policy for the responsible use of AI in government (Version 2.0)\_\_(external link)](https://www.digital.gov.au/policy/ai/policy).
+Our approach aligns with the [Guidance for AI Adoption \_\_(external link)](https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices/guidance-ai-adoption-implementation-guidance). This guidance sets out 6 essential practices for safe and responsible AI use. We also align with the Digital Transformation Agency’s [Policy for the responsible use of AI in government \_\_(external link)](https://www.digital.gov.au/ai/ai-in-government-policy).
 
 Across the department, we use approved AI tools for targeted purposes, including routine business tasks, information analysis and specialist technical work. This helps staff focus on more complex, high-value work.
 
@@ -150,7 +150,7 @@ Where we use AI, it:
 - provides insights to support staff
 - is reviewed and validated by a person before it informs decisions or advice.
 
-We use AI in limited cases to support consultation and engagement processes. For example, AI assists with analysing submissions received through our [Consultation Hub](https://consult.industry.gov.au/), including identifying themes and insights for human review.
+We use AI in limited cases to support consultation and engagement processes. For example, AI assists with analysing submissions received through our [Consultation hub](https://consult.industry.gov.au/), including identifying themes and insights for human review.
 
 In these cases:
 
@@ -178,7 +178,7 @@ Our AI Governance Committee (AIGC) provides central oversight for AI use across 
 
 ### AI Accountable Official
 
-Our Chief Information Officer is the AI Accountable Official. This role implements the [Policy for the responsible use of AI in government (Version 2.0)\_\_(external link)](https://www.digital.gov.au/policy/ai/policy) and ensures appropriate governance, oversight and risk management.
+Our Chief Information Officer is the AI Accountable Official. This role implements the [Policy for the responsible use of AI in government \_\_(external link)](https://www.digital.gov.au/ai/ai-in-government-policy) and ensures appropriate governance, oversight and risk management.
 
 ### Chief AI Officer
 
@@ -190,7 +190,7 @@ We have appointed a Chief AI Officer in line with the [APS AI Plan \_\_(external
 
 We assess new uses of AI before they are introduced. This includes considering risks and impacts. AI can produce inaccurate, incomplete or biased information. We manage these risks through governance, staff training and guidance, and human review of AI-generated content.
 
-We also consider cyber security, privacy, records management and information access requirements when using AI. This includes our obligations under the [Privacy Act 1988 \_\_(external link)](https://www.legislation.gov.au/C2004A03712/latest/text), [Archives Act 1983 \_\_(external link)](https://www.legislation.gov.au/C2004A02796/latest/text) and [Freedom of Information Act 1982 \_\_(external link)](https://www.legislation.gov.au/C2004A02562/latest/text).
+We also consider cyber security, privacy, records management and information access requirements when using AI. This includes our obligations under the [_Privacy Act 1988_ \_\_(external link)](https://www.legislation.gov.au/C2004A03712/latest/text), [_Archives Act 1983_ \_\_(external link)](https://www.legislation.gov.au/C2004A02796/latest/text) and [_Freedom of Information Act 1982_ \_\_(external link)](https://www.legislation.gov.au/C2004A02562/latest/text).
 
 ## Monitoring and review
 
@@ -214,6 +214,8 @@ We are committed to using AI safely, responsibly and transparently.
 
 \_\_ Link copied
 
+[Raise a concern about our department’s AI use \_\_](https://www.industry.gov.au/contact-us/feedback-and-complaints/raise-concern-about-our-departments-ai-use)
+
 [Learn more about our corporate governance and integrity controls \_\_](https://www.industry.gov.au/corporate-governance)
 
 [Read NAIC's Guidance for AI Adoption \_\_(external link)](https://www.ai.gov.au/staying-safe-and-responsible/essential-ai-practices)
@@ -228,4 +230,4 @@ We are committed to using AI safely, responsibly and transparently.
 
 Email
 
-[info@industry.gov.au](mailto:info@industry.gov.au)
+[CAIO@industry.gov.au](mailto:CAIO@industry.gov.au)
