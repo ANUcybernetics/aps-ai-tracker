@@ -130,6 +130,11 @@ abbr = "AASB"
 date = "2026-12-15"
 reason = "'website temporarily unavailable' notice pointing to the Federal Register of Legislation and AUASB, not the statement"
 
+[[quarantine]]
+abbr = "SEACARE"
+date = "2026-12-19"
+reason = "Chrome ERR_TOO_MANY_REDIRECTS error page, not the statement"
+
 [[confirmed]]
 abbr = "AEC"
 date = "2025-11-12T10:16"
