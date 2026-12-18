@@ -3,7 +3,7 @@ abbr: FINANCE
 agency: Department of Finance
 final_url: https://www.finance.gov.au/about-us/corporate-reporting/artificial-intelligence-ai-transparency-statement
 source_url: https://www.finance.gov.au/about-us/artificial-intelligence-ai-transparency-statement
-title: Artificial Intelligence (AI) Transparency Statement | finance1
+title: Artificial Intelligence (AI) Transparency Statement | Department of Finance
 ---
 
 The Department of Finance (Finance) is committed to the safe and responsible use of artificial intelligence (AI). We consider AI to offer significant opportunities to improve productivity and service delivery while preserving accountability, transparency and public trust.
